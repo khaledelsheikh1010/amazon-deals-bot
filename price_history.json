@@ -30177,7 +30177,7 @@
         "price": 17938.4
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0GSVY2KY7": {
     "title": "Samsung Galaxy A57 5G Android Smartphone, 512GB Storage, 12GB RAM, 6X OS Upgrades, Large Display, 50MP Camera, Long Battery Life, Awesome Navy - 1 Year Warranty/Local Version",
@@ -31915,7 +31915,7 @@
         "price": 170.02
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0CNZ7G676": {
     "title": "Earldom Desktop Adjustable Aluminum Aloy Premium Smartphone Stand Foldable EH-161",
@@ -47686,9 +47686,10 @@
   "B08FWWJMKQ": {
     "title": "Telescopic Sink Holder, Expandable Storage Drain Basket Rack, Home Kitchen Sink Organizer Drain Basket for Sponges, Soaps, Scrubbers",
     "url": "https://www.amazon.eg/dp/B08FWWJMKQ",
-    "last_price": 109.9,
-    "lowest_price": 109.9,
+    "last_price": 22.48,
+    "lowest_price": 22.48,
     "highest_price": 109.9,
+    "last_alerted_price": 22.48,
     "history": [
       {
         "timestamp": 1793433184,
@@ -47705,9 +47706,13 @@
       {
         "timestamp": 1793435629,
         "price": 109.9
+      },
+      {
+        "timestamp": 1796432526,
+        "price": 22.48
       }
     ],
-    "last_seen": 1793435629
+    "last_seen": 1796432526
   },
   "B07ZQ4TX62": {
     "title": "Mumusuki Meat Tenderizer Hammer& Poultry Zinc Alloy Double-Side Chicken Beater Beef Hammer Home Kitchen Cooking Household Tool for Meat Ingredients Chef Housewife",
@@ -73834,7 +73839,7 @@
         "price": 2117.38
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B0DK6Q3FF4": {
     "title": "adidas",
@@ -76839,7 +76844,7 @@
         "price": 899.1
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B07B6ML1VJ": {
     "title": "SKMEI",
@@ -77126,7 +77131,7 @@
         "price": 849.6
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0FMR7H8FT": {
     "title": "Oraimo OSW-807 Watch 6 Smartwatch, HD Display, BT Calling - Black",
@@ -78187,7 +78192,7 @@
         "price": 2237.41
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0G4HFZC3D": {
     "title": "SKMEI",
@@ -78591,8 +78596,8 @@
   "B0BG292N8B": {
     "title": "BareTulip Watch Box Organizer for Men Watch Case Holder 6 Slot Watch Box Pu Leather Watch Display with Glass Window and Lock Black",
     "url": "https://www.amazon.eg/dp/B0BG292N8B",
-    "last_price": 211.28,
-    "lowest_price": 211.28,
+    "last_price": 200.95,
+    "lowest_price": 200.95,
     "highest_price": 251.59,
     "last_alerted_price": null,
     "history": [
@@ -78735,9 +78740,13 @@
       {
         "timestamp": 1795940612,
         "price": 211.28
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 200.95
       }
     ],
-    "last_seen": 1795959605
+    "last_seen": 1796432438
   },
   "B0GL9C7WJD": {
     "title": "HUAWEI Band 11 Pro Health & GNSS Position Fitness Tracker, Enhanced Sleep Tracking, All-Day Health Monitoring, Ultra-Slim & Comfort Wear, Compatible with iOS & Android, Smart Watch, Black",
@@ -84695,13 +84704,12 @@
     "last_seen": 1796221767
   },
   "B0DWLVD4HN": {
-    "title": "Digital Waterproof Stylish Wrist Smart Watch LED Band for Kids, Birthday Gift, Toys, Colorful Cartoon Character Super Hero for Boys & Girls Age 2 to 12 Years Multicolor (Red Spiderman)",
+    "title": "KIDSZONE Digital Waterproof Stylish Wrist Smart Watch LED Band for Kids, Birthday Gift, Toys, Colorful Cartoon Character Super Hero for Boys & Girls Age 2 to 12 Years Multicolor (Red Spiderman)",
     "url": "https://www.amazon.eg/dp/B0DWLVD4HN",
-    "last_price": 50.63,
+    "last_price": 58.65,
     "lowest_price": 50.63,
     "highest_price": 75.0,
     "last_alerted_price": null,
-    "last_alerted_used_price": null,
     "history": [
       {
         "timestamp": 1793433684,
@@ -84718,9 +84726,13 @@
       {
         "timestamp": 1795186757,
         "price": 50.63
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 58.65
       }
     ],
-    "last_seen": 1795186757
+    "last_seen": 1796432438
   },
   "B0H61QB8CS": {
     "title": "Interactive Banana Fruit Sensory Musical Toy, Touch Activated Music Plush Toy with Magic Sound Play, Soft Interactive Plush for Friends, Couples",
@@ -117205,8 +117217,8 @@
   "B0BTZ9WBQW": {
     "title": "YC FOOTBALL VEST Nebulin Men Sports Bra",
     "url": "https://www.amazon.eg/dp/B0BTZ9WBQW",
-    "last_price": 162.42,
-    "lowest_price": 162.42,
+    "last_price": 159.48,
+    "lowest_price": 159.48,
     "highest_price": 198.0,
     "last_alerted_price": null,
     "history": [
@@ -117225,9 +117237,13 @@
       {
         "timestamp": 1795980074,
         "price": 162.42
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 159.48
       }
     ],
-    "last_seen": 1796222068
+    "last_seen": 1796432438
   },
   "B0HBN96FYL": {
     "title": "Meza",
@@ -137140,9 +137156,10 @@
   "B0CPFH99BZ": {
     "title": "Hanging Net String Shopping Bags 3Pcs Reusable Produce Bags Vegetables Fruits Commodities Outgoing Travel Tote String Bag Portable Grocery Mesh Bags（Green ）",
     "url": "https://www.amazon.eg/dp/B0CPFH99BZ",
-    "last_price": 139.0,
-    "lowest_price": 139.0,
+    "last_price": 97.51,
+    "lowest_price": 97.51,
     "highest_price": 139.0,
+    "last_alerted_price": null,
     "history": [
       {
         "timestamp": 1793434212,
@@ -137159,9 +137176,13 @@
       {
         "timestamp": 1793436676,
         "price": 139.0
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 97.51
       }
     ],
-    "last_seen": 1793436676
+    "last_seen": 1796432534
   },
   "B0HLDZFDHS": {
     "title": "Misr Café instant coffee, 50gm (Pack of 2)",
@@ -148193,7 +148214,7 @@
   "B0FMR6KPJG": {
     "title": "Oraimo OTW-324 SpaceBuds Lite Wireless Earbuds, 40H Playtime – Black",
     "url": "https://www.amazon.eg/dp/B0FMR6KPJG",
-    "last_price": 535.5,
+    "last_price": 540.0,
     "lowest_price": 509.15,
     "highest_price": 650.0,
     "last_alerted_price": null,
@@ -148305,9 +148326,13 @@
       {
         "timestamp": 1796407497,
         "price": 535.5
+      },
+      {
+        "timestamp": 1796432498,
+        "price": 540.0
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0C7CQT9ZS": {
     "title": "Anker Soundcore VI R50i True Wireless Earbuds with 10mm Drivers for Powerful Bass, Bluetooth 5.3, Long Playtime (30 Hours), Water Resistant, 2 Clear Mics, and 22 Preset EQs,18 Months Warranty",
@@ -148480,7 +148505,7 @@
   "B07XLML2YS": {
     "title": "Tapo c200 360-degree smart wi-fi pan and tilt camera, 1080 p - white",
     "url": "https://www.amazon.eg/dp/B07XLML2YS",
-    "last_price": 936.32,
+    "last_price": 923.36,
     "lowest_price": 799.2,
     "highest_price": 1149.0,
     "last_alerted_price": null,
@@ -148560,9 +148585,13 @@
       {
         "timestamp": 1796050808,
         "price": 936.32
+      },
+      {
+        "timestamp": 1796432498,
+        "price": 923.36
       }
     ],
-    "last_seen": 1796050808
+    "last_seen": 1796432498
   },
   "B0DRDQZBC5": {
     "title": "Camelion Super Heavy Duty R6 AA Zinc-Carbon Batteries – Economical Power (Box of 12)",
@@ -148734,7 +148763,7 @@
   "B0CLPKWSHQ": {
     "title": "Joyroom JR-W020 20W PD 10000mAh Magnetic Wireless Power Bank - Black",
     "url": "https://www.amazon.eg/dp/B0CLPKWSHQ",
-    "last_price": 796.62,
+    "last_price": 783.06,
     "lowest_price": 764.15,
     "highest_price": 999.0,
     "last_alerted_price": null,
@@ -148798,9 +148827,13 @@
       {
         "timestamp": 1796407497,
         "price": 796.62
+      },
+      {
+        "timestamp": 1796432498,
+        "price": 783.06
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B08JD5PV9F": {
     "title": "Kingston 64GB Exodia USB 3.20 Flash - DTX/64GB",
@@ -148995,7 +149028,7 @@
         "price": 638.1
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0GSVQJ1XX": {
     "title": "Samsung Galaxy A57 5G Android Smartphone, 256GB Storage, 8GB RAM, 6x OS Upgrades, Large Display, 50MP Camera, Long Battery Life, Awesome Navy - 1 Year Warranty/Local Version",
@@ -149188,7 +149221,7 @@
   "B0F98H2B53": {
     "title": "Anker Zolo Power Bank,20KmAh 22.5W Max Portable Charger, USB-C In and Out Fast Charging Battery Pack, Slim Travel Essential Phone Power Bank,18 Month Warranty, Black",
     "url": "https://www.amazon.eg/dp/B0F98H2B53",
-    "last_price": 1234.76,
+    "last_price": 1256.36,
     "lowest_price": 1010.98,
     "highest_price": 1799.0,
     "last_alerted_price": null,
@@ -149304,9 +149337,13 @@
       {
         "timestamp": 1796407497,
         "price": 1234.76
+      },
+      {
+        "timestamp": 1796432498,
+        "price": 1256.36
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0D4HKNTM5": {
     "title": "Aimery Active Stylus Pen for Touchscreen Android iPhone Tablet Phone，Touch Screen Pen for iPhone/iPad/Pencil/Samsung/iOS/Lenovo/Huawei/Vivo - White",
@@ -149741,7 +149778,7 @@
   "B0DBHRWRKC": {
     "title": "Xiaomi Wireless Earphones, Redmi buds 6 Play, 36 Hours Playtime, AI Call Noise Reduction, Ultra Lightweight, Compatible with Google Fast Pair, Fast Charging, Black |6 month manufacturer warranty",
     "url": "https://www.amazon.eg/dp/B0DBHRWRKC",
-    "last_price": 657.0,
+    "last_price": 668.68,
     "lowest_price": 625.5,
     "highest_price": 731.74,
     "last_alerted_price": null,
@@ -149841,9 +149878,13 @@
       {
         "timestamp": 1795820064,
         "price": 657.0
+      },
+      {
+        "timestamp": 1796432498,
+        "price": 668.68
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0GD8L1BKT": {
     "title": "SkyLine Digital Satellite Receiver Full High Definition HD-555X",
@@ -151654,7 +151695,7 @@
         "price": 552.53
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0DCVPD66R": {
     "title": "soundcore by Anker R50i VI True Wireless Earbuds, 10mm Drivers with Big Bass, Bluetooth 5.3, 30H Long Playtime, Water-Resistant, 2 Mics for AI Clear Calls, (Blue) - 18 Months Warranty",
@@ -156885,7 +156926,7 @@
         "price": 1104.15
       }
     ],
-    "last_seen": 1796407502
+    "last_seen": 1796432504
   },
   "B0CN52B6RR": {
     "title": "LENOK USB C Charger Cable 60W type C to type C Cable PD 3.0(6.5ft/2m), Compatible with iPhone 15/15 Pro/Samsung Galaxy S23/22/Z Fold/Z Flip/Google Pixel 7/MacBook Air iPad Pro/Mini iPad 10, etc. (2 M)",
@@ -157276,11 +157317,10 @@
   "B0G9TFMSDG": {
     "title": "Travel Plug Adapter – Gulf Plug",
     "url": "https://www.amazon.eg/dp/B0G9TFMSDG",
-    "last_price": 65.55,
-    "lowest_price": 61.0,
+    "last_price": 56.65,
+    "lowest_price": 56.65,
     "highest_price": 73.21,
     "last_alerted_price": null,
-    "last_alerted_used_price": null,
     "history": [
       {
         "timestamp": 1793514987,
@@ -157305,9 +157345,13 @@
       {
         "timestamp": 1795117633,
         "price": 65.55
+      },
+      {
+        "timestamp": 1796432498,
+        "price": 56.65
       }
     ],
-    "last_seen": 1795655062
+    "last_seen": 1796432498
   },
   "B0HLXXYXFM": {
     "title": "XIAOMI REDMI Note 17 4G Smartphone 8G+256G Black - 18-Month Warranty",
@@ -158522,7 +158566,7 @@
         "price": 7739.1
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B072MSNSR8": {
     "title": "JOYROOM S-UM018A9 USB-A to Micro USB Cable, 2.4A Fast Charging & High-Speed Data Transfer, Durable Charging Cord for Android Phones, Power Banks & Micro USB Devices, 1M – Black",
@@ -192832,11 +192876,10 @@
   "B0B2NSKCBZ": {
     "title": "Spray bottles,3 PCS Small Refillable Containers Set Clear Empty Fine Mist Mini Travel Bottle Suit for Travel,Perfume Cosmetic,Make-up,Hair Spray and other Liquids- 60ml",
     "url": "https://www.amazon.eg/dp/B0B2NSKCBZ",
-    "last_price": 34.98,
-    "lowest_price": 34.98,
+    "last_price": 30.21,
+    "lowest_price": 30.21,
     "highest_price": 60.0,
     "last_alerted_price": 34.98,
-    "last_alerted_used_price": 41.42,
     "history": [
       {
         "timestamp": 1793515442,
@@ -192881,9 +192924,13 @@
       {
         "timestamp": 1795042336,
         "price": 34.98
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 30.21
       }
     ],
-    "last_seen": 1795668706
+    "last_seen": 1796432459
   },
   "B0DG5MQR3G": {
     "title": "Gliss Ultimate Repair Shampoo, 400ml — For severely damaged hair, this powerful repair shampoo strengthens and rejuvenates for noticeably healthier hair",
@@ -233362,7 +233409,7 @@
         "price": 54.42
       }
     ],
-    "last_seen": 1796407362
+    "last_seen": 1796432459
   },
   "B096VSVZTZ": {
     "title": "Mintra",
@@ -233515,11 +233562,10 @@
   "B0F897LSMQ": {
     "title": "Glasses Night Driving HD Day – 2 Pack Polarized Wrap Around Sunglasses for Men & Women – Anti-Glare UV Protection Eyewear for Driving, Black & Yellow Lenses, Unisex Vision Goggles",
     "url": "https://www.amazon.eg/dp/B0F897LSMQ",
-    "last_price": 73.68,
-    "lowest_price": 73.68,
+    "last_price": 72.25,
+    "lowest_price": 72.25,
     "highest_price": 85.0,
     "last_alerted_price": null,
-    "last_alerted_used_price": null,
     "history": [
       {
         "timestamp": 1793515790,
@@ -233536,9 +233582,13 @@
       {
         "timestamp": 1795042419,
         "price": 73.68
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 72.25
       }
     ],
-    "last_seen": 1795668713
+    "last_seen": 1796432438
   },
   "B0CRPSZ7N6": {
     "title": "junior",
@@ -233877,20 +233927,23 @@
     "last_seen": 1795668713
   },
   "B0B7CMDMRQ": {
-    "title": "iLOCK",
+    "title": "iLOCK Travel Plug adapter Converter, 6 Pieces, White and black",
     "url": "https://www.amazon.eg/dp/B0B7CMDMRQ",
-    "last_price": 278.07,
-    "lowest_price": 278.07,
+    "last_price": 236.36,
+    "lowest_price": 236.36,
     "highest_price": 278.07,
     "last_alerted_price": null,
-    "last_alerted_used_price": null,
     "history": [
       {
         "timestamp": 1793515790,
         "price": 278.07
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 236.36
       }
     ],
-    "last_seen": 1795668724
+    "last_seen": 1796432510
   },
   "B07N1F68PZ": {
     "title": "Longang 110 Lbs Digital Hanging Luggage Scale with Backlit for Travel, Rubber Paint Handle and Battery Included (Silver, 1 Pc)",
@@ -234348,7 +234401,7 @@
         "price": 32.4
       }
     ],
-    "last_seen": 1796222068
+    "last_seen": 1796432438
   },
   "B0GMY78ZVX": {
     "title": "Baseball Cap — Adjustable Unisex Hat for Men & Women| Breathable, Packable Cap with Adjustable Strap",
@@ -264786,7 +264839,7 @@
         "price": 116.1
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0F9WXCGHG": {
     "title": "AJYAL",
@@ -270980,7 +271033,7 @@
         "price": 552.6
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0DL68BY75": {
     "title": "Joyroom JR-S-A42 30W Type-C to Lightning Cable 1.2M - Black",
@@ -273207,8 +273260,8 @@
   "B0DX5YFMSP": {
     "title": "Ultra3 Smart Watch, Elegant Design 49MM, Fitness Tracker, Calls, Wireless Charging, for IOS & android store, for men and women, 7 straps, straps print and package box may vary (orange)",
     "url": "https://www.amazon.eg/dp/B0DX5YFMSP",
-    "last_price": 457.2,
-    "lowest_price": 399.5,
+    "last_price": 381.65,
+    "lowest_price": 381.65,
     "highest_price": 599.0,
     "last_alerted_price": null,
     "history": [
@@ -273235,9 +273288,13 @@
       {
         "timestamp": 1796407497,
         "price": 457.2
+      },
+      {
+        "timestamp": 1796432498,
+        "price": 381.65
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0DCFRFV9R": {
     "title": "Joyroom JR-BP560S Passive Stylus Pen, Compatible with Touchscreen Devices, Lightweight & Precise – White (12-Month Warranty)",
@@ -273616,7 +273673,7 @@
         "price": 75.33
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B07GN87TQJ": {
     "title": "RGB Gaming Mouse Pad 90x40cm, Rubber Speed Surface Mouse Pad with LED Lighting Edge, Compatible with All Mouse Sensors, Non-Slip Large Gaming Desk Mat – Black",
@@ -273695,7 +273752,7 @@
         "price": 1324.3
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B0FQP3VRMP": {
     "title": "AMILIFECASES Magnetic for iPhone 17 Pro Max Case, Compatible with MagSafe [Anti-Yellowing] Slim Protective Phone Case for iPhone 17 Pro Max, Clear",
@@ -276464,7 +276521,7 @@
         "price": 925.2
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432504
   },
   "B0D7DKJ75M": {
     "title": "Anker MagGo Power Bank, Ultra Slim 10000mAh Magnetic Battery Pack, Qi2 Certified, Portable,15W Ultra Fast MagSafe Compatible Charger, Ergonomic Design, For iPhone 16/15/14/13/12- Black",
@@ -276762,7 +276819,7 @@
         "price": 53.06
       }
     ],
-    "last_seen": 1796407502
+    "last_seen": 1796432504
   },
   "B0GYQKB2GB": {
     "title": "HUAWEI WATCH FIT 5 Smart Watch, 43mm FullView Display, iOS & Android, up to 10 Days Battery Life, Sleep & Health Monitor, Heart Rate Monitor, SpO2, GPS, Mini Work-out, Black with free straps",
@@ -277387,7 +277444,7 @@
         "price": 1388.21
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B0875TG95Z": {
     "title": "UGREEN CAT8 Shielded Round Braided Cable Modular Plugs 5m",
@@ -280269,7 +280326,7 @@
         "price": 209.34
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432504
   },
   "B0GFV7L88Y": {
     "title": "Laptop & Multipurpose Stickers – 19 Pcs Cute Quote Vinyl Decals | Waterproof, Scratch & Heat Resistant | For Laptops, Bottles, Mugs & Mirrors | Perfect Gear Personalization",
@@ -281099,7 +281156,7 @@
         "price": 614.23
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432510
   },
   "B0CCN9NHTC": {
     "title": "Crucial BX500 1TB 3D NAND SATA 2.5 Inch Internal SSD - Up to 540MB/s - CT1000BX500SSD101 (Acronis Edition)",
@@ -282536,7 +282593,7 @@
         "price": 314.97
       }
     ],
-    "last_seen": 1796407502
+    "last_seen": 1796432504
   },
   "B0F1G1TNDS": {
     "title": "Acer USB C SD Card Reader, Dual Type-C Slots for Memory Card Reader, Aluminum Micro SD Card Camera Adapter for MicroSD, SDHC, SDXC, Compatible with iPhone 16/15",
@@ -352663,7 +352720,7 @@
         "price": 828.0
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0HPP6GZM7": {
     "title": "Samsung Galaxy Z Fold8 Black, 512GB, All-new Shape, Customized Processor, 4800 mAh Battery, 12GB RAM, Dual 50MP Camera, Now Nudge - 1 Year Warranty/Local Version",
@@ -367646,7 +367703,7 @@
         "price": 70.08
       }
     ],
-    "last_seen": 1796407620
+    "last_seen": 1796432517
   },
   "B0BKB174YS": {
     "title": "Mr. Cleaner Yossie 4 Count Stainless Steel Wire Sponge Set",
@@ -380776,20 +380833,23 @@
     "last_seen": 1794308082
   },
   "B0FTXVK6Z8": {
-    "title": "Dice",
+    "title": "Dice Boys DSB-S-H P*3 Socks (pack of 3)",
     "url": "https://www.amazon.eg/dp/B0FTXVK6Z8",
-    "last_price": 68.0,
-    "lowest_price": 68.0,
+    "last_price": 61.2,
+    "lowest_price": 61.2,
     "highest_price": 68.0,
     "last_alerted_price": null,
-    "last_alerted_used_price": null,
     "history": [
       {
         "timestamp": 1793947656,
         "price": 68.0
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 61.2
       }
     ],
-    "last_seen": 1795271849
+    "last_seen": 1796432438
   },
   "B0CRPRWQFM": {
     "title": "junior",
@@ -404975,7 +405035,7 @@
         "price": 1224.97
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432504
   },
   "B0GNKBG4BR": {
     "title": "OPPO A6 4G Smartphone 256GB 8GB RAM Sapphire Blue, Unlocked Dual SIM, 6.75 Inch HD+ LCD 120Hz Display, Snapdragon 685, 50MP Dual Camera, All Day Battery, ColorOS 15, Side Fingerprint",
@@ -406686,7 +406746,7 @@
         "price": 4589.1
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432510
   },
   "B0DK3Z3S7T": {
     "title": "Apple iPad Mini (A17 Pro): 8.3 inch Liquid Retina Display, 128 GB, WiFi 6E, 12 MP Front/12 MP Rear Camera, Touch ID, All Day Battery - Space Grey",
@@ -407316,7 +407376,7 @@
         "price": 880.16
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0HJBD26DM": {
     "title": "AirPods 5 with Wireless Charging Case",
@@ -409601,7 +409661,7 @@
         "price": 834.57
       }
     ],
-    "last_seen": 1796407620
+    "last_seen": 1796432517
   },
   "B0FG1GHSZS": {
     "title": "Nespresso Accessory Pack (Pack May Vary)",
@@ -409672,7 +409732,7 @@
         "price": 317.44
       }
     ],
-    "last_seen": 1796407620
+    "last_seen": 1796432517
   },
   "B08WJM8JTV": {
     "title": "El Yassin Jasin Silicone Spatula, 6x10 in Assorted Colors",
@@ -416900,7 +416960,7 @@
         "price": 3103.97
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0D22WMH4X": {
     "title": "Samsung 65 Inch TV Neo Quantum Processor 4K QLED - Titan Black - QA65QN85DBUXEG [2024 Model]",
@@ -428615,7 +428675,7 @@
   "B0D4ZL3CNS": {
     "title": "Portal Glass Ribbed Mugs for Coffee, Tea, Cappuccino - Glass Drinking Mugs with Handle - Pack Of 3",
     "url": "https://www.amazon.eg/dp/B0D4ZL3CNS",
-    "last_price": 47.1,
+    "last_price": 41.75,
     "lowest_price": 36.21,
     "highest_price": 93.52,
     "last_alerted_price": 36.21,
@@ -428643,9 +428703,13 @@
       {
         "timestamp": 1796222426,
         "price": 47.1
+      },
+      {
+        "timestamp": 1796432517,
+        "price": 41.75
       }
     ],
-    "last_seen": 1796222426
+    "last_seen": 1796432517
   },
   "B0C65NNJQ4": {
     "title": "Portal ElJoker Tea Cup Mug Coffee Mug set of 6",
@@ -429589,7 +429653,7 @@
         "price": 508.5
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B096QWHDD4": {
     "title": "Uni-T UT33D+ series: Palm size digital Multimeter Voltmeter Avometer - 2724830654568",
@@ -434899,8 +434963,8 @@
   "B086PKMZ21": {
     "title": "Razer BlackShark V2 X - Wired Gaming Headset - Black - RZ04-03240100-R3M1",
     "url": "https://www.amazon.eg/dp/B086PKMZ21",
-    "last_price": 2185.97,
-    "lowest_price": 2185.97,
+    "last_price": 2172.33,
+    "lowest_price": 2172.33,
     "highest_price": 3752.7,
     "last_alerted_price": null,
     "history": [
@@ -434951,9 +435015,13 @@
       {
         "timestamp": 1796082195,
         "price": 2185.97
+      },
+      {
+        "timestamp": 1796432498,
+        "price": 2172.33
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0HFS19B1Q": {
     "title": "Lenovo",
@@ -435235,7 +435303,7 @@
         "price": 945.0
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0H68VKBRN": {
     "title": "Haier 43 Inch FHD Smart TV, 60Hz Refresh Rate, Dolby Digital Decoding, dbx-tv Sound Effect, Virtual Surround Sound, WiFi Bluetooth5.1, Netflix/YouTube, English/Arabic, Egypt Version - H43S80GFX",
@@ -440872,7 +440940,7 @@
         "price": 216.49
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0CT5VYFM2": {
     "title": "JYC CREATIVE Holland Flag, 90 cm x 150 cm, Orange, White, Blue, Patriotic, Foldable, Polyester, Flag, Multiple occasions, Demonstrations, Indoor, Outdoor (Moderate), Sports, Buildings",
@@ -444614,13 +444682,12 @@
     "last_seen": 1794398700
   },
   "B0BVRQ3FSJ": {
-    "title": "Dice",
+    "title": "Dice womens long short for women DW long short Shorts (pack of 1)",
     "url": "https://www.amazon.eg/dp/B0BVRQ3FSJ",
-    "last_price": 145.0,
-    "lowest_price": 145.0,
+    "last_price": 105.84,
+    "lowest_price": 105.84,
     "highest_price": 152.0,
     "last_alerted_price": null,
-    "last_alerted_used_price": null,
     "history": [
       {
         "timestamp": 1794398703,
@@ -444629,9 +444696,13 @@
       {
         "timestamp": 1795028693,
         "price": 145.0
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 105.84
       }
     ],
-    "last_seen": 1795296992
+    "last_seen": 1796432438
   },
   "B091CVSV91": {
     "title": "Cottonil",
@@ -446683,8 +446754,8 @@
   "B07NVPFR18": {
     "title": "Scarf Organizer 28 Hole- Multi Color",
     "url": "https://www.amazon.eg/dp/B07NVPFR18",
-    "last_price": 65.21,
-    "lowest_price": 65.21,
+    "last_price": 64.07,
+    "lowest_price": 64.07,
     "highest_price": 100.39,
     "last_alerted_price": null,
     "history": [
@@ -446707,9 +446778,13 @@
       {
         "timestamp": 1795910593,
         "price": 65.21
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 64.07
       }
     ],
-    "last_seen": 1796222068
+    "last_seen": 1796432438
   },
   "B0CSD7LC81": {
     "title": "Fishinsea",
@@ -456768,7 +456843,7 @@
         "price": 1286.92
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B0FKTNLMJ9": {
     "title": "Aula Win68 He Magnetic Keyboard Rapid Trigger Graywood Swtich 8000Hz RGB TKL Hot Swap Gaming Keyboard Black (1 Year Warranty)",
@@ -465176,7 +465251,7 @@
         "price": 766.67
       }
     ],
-    "last_seen": 1796407620
+    "last_seen": 1796432517
   },
   "B09QLCH5SJ": {
     "title": "elyassin black coffee towel holder",
@@ -470739,11 +470814,10 @@
   "B0976FJ4VG": {
     "title": "Baking sheet set for cupcakes - 100 pieces, multi color",
     "url": "https://www.amazon.eg/dp/B0976FJ4VG",
-    "last_price": 30.78,
-    "lowest_price": 30.78,
+    "last_price": 28.54,
+    "lowest_price": 28.54,
     "highest_price": 33.37,
     "last_alerted_price": null,
-    "last_alerted_used_price": null,
     "history": [
       {
         "timestamp": 1795028544,
@@ -470752,9 +470826,13 @@
       {
         "timestamp": 1795118307,
         "price": 30.78
+      },
+      {
+        "timestamp": 1796432517,
+        "price": 28.54
       }
     ],
-    "last_seen": 1795474871
+    "last_seen": 1796432517
   },
   "B091D15XWF": {
     "title": "Dishwashing reusable latex gloves-medium - yellow",
@@ -491255,7 +491333,7 @@
         "price": 5524.15
       }
     ],
-    "last_seen": 1796407515
+    "last_seen": 1796432491
   },
   "B0DZHNGR82": {
     "title": "Samsung Galaxy A26 5G, Android Smartphone, 256GB Storage, 8GB RAM, Black, Large Display, Long Battery Life 1 Year Warranty/Local Version",
@@ -496514,7 +496592,7 @@
         "price": 2167.76
       }
     ],
-    "last_seen": 1796222068
+    "last_seen": 1796432453
   },
   "B0FSSZP9VP": {
     "title": "Amazon.eg product",
@@ -501049,7 +501127,7 @@
         "price": 806.65
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B000GHWSG6": {
     "title": "Amazon.eg product",
@@ -501772,7 +501850,7 @@
         "price": 899.1
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0HKF75HX9": {
     "title": "DeFacto",
@@ -503651,7 +503729,7 @@
         "price": 1749.6
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0HLQ2KRCJ": {
     "title": "TV16 Portable Smart Projector 1080P Native VOMA Auto Focus Auto Keystone Correction Outdoor Cinema Projector with Built-in Apps, WiFi 6 Bluetooth For Phones, TVs, Laptops, PS5",
@@ -504924,8 +505002,8 @@
   "B091BPXPB1": {
     "title": "Little Deer Earrings Necklace Ring Pendant Bracelet Jewelry Display Stand Tray Tree Storage Racks",
     "url": "https://www.amazon.eg/dp/B091BPXPB1",
-    "last_price": 40.8,
-    "lowest_price": 40.8,
+    "last_price": 39.67,
+    "lowest_price": 39.67,
     "highest_price": 70.0,
     "last_alerted_price": 40.8,
     "history": [
@@ -504940,9 +505018,13 @@
       {
         "timestamp": 1796059184,
         "price": 40.8
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 39.67
       }
     ],
-    "last_seen": 1796222068
+    "last_seen": 1796432438
   },
   "B0B9NKB1XY": {
     "title": "DALY",
@@ -517854,7 +517936,7 @@
         "price": 2080.36
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0FT421DLW": {
     "title": "adidas mens DURAMO RC2 M SHOES",
@@ -517964,17 +518046,21 @@
   "B0G4N9QF9Z": {
     "title": "Women's Stylish Suede Buckle Clogs - Non-Slip Sole and Comfortable",
     "url": "https://www.amazon.eg/dp/B0G4N9QF9Z",
-    "last_price": 608.4,
-    "lowest_price": 608.4,
+    "last_price": 597.75,
+    "lowest_price": 597.75,
     "highest_price": 608.4,
     "last_alerted_price": 608.4,
     "history": [
       {
         "timestamp": 1795789436,
         "price": 608.4
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 597.75
       }
     ],
-    "last_seen": 1796222068
+    "last_seen": 1796432438
   },
   "B0D73WDF35": {
     "title": "adidas mens VS PACE 2.0 Sneaker",
@@ -518083,7 +518169,7 @@
         "price": 2062.95
       }
     ],
-    "last_seen": 1796222077
+    "last_seen": 1796432444
   },
   "B0D5HMS5Q4": {
     "title": "Charmaine Crop Top Bralette Bra for Girls",
@@ -518098,7 +518184,7 @@
         "price": 129.6
       }
     ],
-    "last_seen": 1796222077
+    "last_seen": 1796432444
   },
   "B08526QVCS": {
     "title": "Aiboxin Elastic No Tie Flat Shoe Laces for Sneakers, Stretch Tieless Shoelaces for Kids & Adults, Magnetic Shoes Strings",
@@ -518136,7 +518222,7 @@
         "price": 215.66
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B0DK4ZJNG5": {
     "title": "adidas BARREDA Shoes",
@@ -518174,7 +518260,7 @@
         "price": 100.5
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B09FGTT847": {
     "title": "Easy-to-Use Lid Bag Organizer",
@@ -518197,7 +518283,7 @@
         "price": 74.19
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B08L5T29QS": {
     "title": "Levi's Mens VINTAGE BW GRAPHIC TEE Classic (pack of 1)",
@@ -518212,7 +518298,7 @@
         "price": 1151.75
       }
     ],
-    "last_seen": 1796222077
+    "last_seen": 1796432445
   },
   "B0HHJR612K": {
     "title": "Junior Baby Girl Winter Mittens Set, 2 Pairs Soft Warm Cozy Hand Mittens, Cute Printed & Solid Design, Newborn Infant Anti-Scratch Hand Covers, Multicolor, 03",
@@ -518246,7 +518332,7 @@
         "price": 1009.8
       }
     ],
-    "last_seen": 1796222077
+    "last_seen": 1796432445
   },
   "B0B5F3J3JD": {
     "title": "Neakhmer Packing Cubes 6 Set, Travel Storage Bags Multifunctional Clothing Sorting Packages, Travel Packing Pouches, Luggage Organizer Pouch, Shoe Bags Assorted Colors",
@@ -518295,7 +518381,7 @@
         "price": 1133.37
       }
     ],
-    "last_seen": 1796222077
+    "last_seen": 1796432438
   },
   "B0FND9LKYV": {
     "title": "2 Pieces 30ml Plastic Empty Refillable Travel Containers with Flip Cap for Face Wash, Hand Cream, Lotion, Shampoo, Conditioner and More - White",
@@ -518318,7 +518404,7 @@
         "price": 52.5
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B0FBS7GT3F": {
     "title": "Now Shoes Men's Classic Oxford Shoes - Lace-Up Formal & Business Attire Footwear AK7",
@@ -518333,7 +518419,7 @@
         "price": 466.65
       }
     ],
-    "last_seen": 1796222077
+    "last_seen": 1796432439
   },
   "B0DWSZHYVQ": {
     "title": "CAESAR Womens women wool plain pullover with collar and multidesign women wool plain pullover with collar and multidesign",
@@ -518363,7 +518449,7 @@
         "price": 2042.1
       }
     ],
-    "last_seen": 1796222077
+    "last_seen": 1796432444
   },
   "B0H7SW3L66": {
     "title": "KX-115 Game Controller Vacuum Pencil Case Hard Shell Storage Organizer Durable Shockproof Design Large Capacity for School Supplies Multi Color and Shapes",
@@ -518386,13 +518472,13 @@
         "price": 199.44
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B0GSK7M2TB": {
     "title": "ISTANBUL MODEL Women’s High-Waist Flare Yoga Pants – Soft Stretch Leggings for Gym, Yoga & Casual Wear",
     "url": "https://www.amazon.eg/dp/B0GSK7M2TB",
-    "last_price": 199.74,
-    "lowest_price": 199.74,
+    "last_price": 195.28,
+    "lowest_price": 195.28,
     "highest_price": 204.2,
     "last_alerted_price": 204.2,
     "history": [
@@ -518403,9 +518489,13 @@
       {
         "timestamp": 1795987300,
         "price": 199.74
+      },
+      {
+        "timestamp": 1796432445,
+        "price": 195.28
       }
     ],
-    "last_seen": 1796222077
+    "last_seen": 1796432445
   },
   "B0HD83YNZK": {
     "title": "Carina Cookies Padded Bra with Lace",
@@ -518420,13 +518510,13 @@
         "price": 170.1
       }
     ],
-    "last_seen": 1796222077
+    "last_seen": 1796432445
   },
   "B0F5X5YZ4X": {
     "title": "Cottonil Womens Cottonil - Sport Cotton Bra For Women Cottonil - Sport Cotton Bra For Women (pack of 1)",
     "url": "https://www.amazon.eg/dp/B0F5X5YZ4X",
-    "last_price": 134.39,
-    "lowest_price": 134.39,
+    "last_price": 131.27,
+    "lowest_price": 131.27,
     "highest_price": 137.51,
     "last_alerted_price": 137.51,
     "history": [
@@ -518437,9 +518527,13 @@
       {
         "timestamp": 1795976154,
         "price": 134.39
+      },
+      {
+        "timestamp": 1796432445,
+        "price": 131.27
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432445
   },
   "B0FT8C84LW": {
     "title": "703326-7033260306- Vinitto Men’s Sports Sneakers with EVA Sole – Comfortable Athletic Running Shoes - Navy, 46 EU",
@@ -518571,7 +518665,7 @@
         "price": 2841.95
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B0F2G23N9B": {
     "title": "adidas MEN DURAMO RC2 M SHOES",
@@ -518586,7 +518680,7 @@
         "price": 2455.65
       }
     ],
-    "last_seen": 1795877186
+    "last_seen": 1796432445
   },
   "B0FJMDX3N2": {
     "title": "Levi's Mens RED TAB VINTAGE TEE Tees (pack of 1)",
@@ -518733,7 +518827,7 @@
         "price": 2851.2
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B0F1XMQTDQ": {
     "title": "adidas UNISEX ADULT F50 CLUB FG/MG SHOES",
@@ -518763,7 +518857,7 @@
         "price": 3232.55
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B0D3XD7CK2": {
     "title": "adidas mens Grand Court Base 00S Shoes",
@@ -518782,7 +518876,7 @@
         "price": 2937.06
       }
     ],
-    "last_seen": 1796222091
+    "last_seen": 1796432453
   },
   "B0GXYQLMP9": {
     "title": "Premium Leather Shoulder Bag, Double Shoulder Armpit Bag for Men, Anti-Theft Hidden Adjustable Shoulder Holster for Men, Black",
@@ -518797,7 +518891,7 @@
         "price": 389.82
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B0G7ZQGPRL": {
     "title": "ACTIV BTS BACKPACK,SKYBLUE,NS",
@@ -518835,7 +518929,7 @@
         "price": 245.16
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B0BQGJJD8R": {
     "title": "GUESS Women's Shoulder Crossbody Handbag Alexie 4G Logo, Beige, Latte Logo, Western",
@@ -518858,7 +518952,7 @@
         "price": 4798.14
       }
     ],
-    "last_seen": 1796407369
+    "last_seen": 1796432465
   },
   "B0F3J3RRRB": {
     "title": "American Tourister FRONTEC spinner 79/29 TSA BLACK",
@@ -518877,7 +518971,7 @@
         "price": 11852.05
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B0F9WXXWX3": {
     "title": "Migo Hard Luggage, Size 28, Grey",
@@ -518896,7 +518990,7 @@
         "price": 2637.64
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B0F4DRG373": {
     "title": "American Tourister LITEVLO 55 CM TSA MINT GREEN",
@@ -518934,7 +519028,7 @@
         "price": 3629.49
       }
     ],
-    "last_seen": 1796407451
+    "last_seen": 1796432459
   },
   "B092336DDC": {
     "title": "ITME 8 Pcs Large Travel Shoe Bags Waterproof and Dustproof Travel Shoe Storage Bags Space Saving Non-Woven Drawstring Shoe Bags Men and Women Transparent Travel Shoe Bags (44 * 32cm/Grey)",
@@ -518976,7 +519070,7 @@
         "price": 213.52
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B09P5CR3RM": {
     "title": "3 Pieces Digital Travel Luggage Scale 110 Lbs Hand Held Digital Weight Suitcase Scale Portable Baggage Travel Bag Scale with Hook, Battery Included",
@@ -518995,12 +519089,12 @@
         "price": 351.61
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B073ZD2ZWJ": {
     "title": "House of Quirk Travel Storage Clothes Packing Cubes Space Savers Bags Cosmetics/Underwear/Socks/Shoes Organizer Pouch (Pack of 6 Maroon) Polyester",
     "url": "https://www.amazon.eg/dp/B073ZD2ZWJ",
-    "last_price": 180.23,
+    "last_price": 185.98,
     "lowest_price": 180.23,
     "highest_price": 186.92,
     "last_alerted_price": 186.92,
@@ -519012,9 +519106,13 @@
       {
         "timestamp": 1795923733,
         "price": 180.23
+      },
+      {
+        "timestamp": 1796432459,
+        "price": 185.98
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B0GYFMCVH6": {
     "title": "Fullora Clear Acrylic Face Mask, Washable and Reusable, Anti-Fog Face Mask for Men and Women",
@@ -519033,7 +519131,7 @@
         "price": 111.59
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B0GMDMGKDK": {
     "title": "Foreveryoung-Wallet-10-Rose & light blue",
@@ -519052,7 +519150,7 @@
         "price": 260.68
       }
     ],
-    "last_seen": 1796407369
+    "last_seen": 1796432465
   },
   "B0F2J4CBDF": {
     "title": "MG-1 3D Glow-in-the-Dark School Backpack Set, 3-Zipper School Bag, Insulated Lunch Bag & Pencil Case, Stylish & Durable for Kids & Students",
@@ -519067,7 +519165,7 @@
         "price": 944.78
       }
     ],
-    "last_seen": 1796407427
+    "last_seen": 1796432465
   },
   "B0DHBMNVBW": {
     "title": "HOPEMOB Small Amber Glass Spray Bottles for Essential Oils, 2 oz, Mini Empty Fine Mist Spray Bottles, Set of 18",
@@ -519090,7 +519188,7 @@
         "price": 421.44
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432465
   },
   "B0H684NGPM": {
     "title": "Shot Glass Dispenser and Holder Including 6 Cups For Filling Liquids Multiple 6 Shot Dispenser",
@@ -519113,7 +519211,7 @@
         "price": 216.87
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432465
   },
   "B0DDTJM9S4": {
     "title": "A02-08-709/35/6 Wallet with 20 Card Slots, Large, Dark Brown",
@@ -519151,13 +519249,13 @@
         "price": 298.54
       }
     ],
-    "last_seen": 1796407369
+    "last_seen": 1796432465
   },
   "B0FT3YX4JL": {
     "title": "2016 KX-5 Silicone Ice Cream Shaped Pencil Case Creative Design Durable and Fun for Kids Students and Daily Use Perfect Stationery Organizer Multicolor",
     "url": "https://www.amazon.eg/dp/B0FT3YX4JL",
-    "last_price": 249.99,
-    "lowest_price": 249.99,
+    "last_price": 247.58,
+    "lowest_price": 247.58,
     "highest_price": 252.41,
     "last_alerted_price": 252.41,
     "history": [
@@ -519168,9 +519266,13 @@
       {
         "timestamp": 1796050913,
         "price": 249.99
+      },
+      {
+        "timestamp": 1796432465,
+        "price": 247.58
       }
     ],
-    "last_seen": 1796407444
+    "last_seen": 1796432465
   },
   "B0D3HQC8VW": {
     "title": "EGYBOX SA Fabric Zipper Laptop Backpack With Zipper Front Pocket And Small Leather Hand Bag For Laptop Protection - Brown",
@@ -519189,7 +519291,7 @@
         "price": 597.19
       }
     ],
-    "last_seen": 1796407558
+    "last_seen": 1796432465
   },
   "B0CXN27X6Q": {
     "title": "Girls 1 Bag (pack of 1)",
@@ -519208,7 +519310,7 @@
         "price": 390.17
       }
     ],
-    "last_seen": 1796407369
+    "last_seen": 1796432465
   },
   "B0DYP4WH8B": {
     "title": "Cubs Premium Duffel Sandstone Beige Large",
@@ -519227,7 +519329,7 @@
         "price": 1409.9
       }
     ],
-    "last_seen": 1796407369
+    "last_seen": 1796432465
   },
   "B0D929YJYP": {
     "title": "Faux Leather Handbag Contains Shoulder Strap And Separate Coins Purse Include Interior Zipper Pocket Elegant Design Specially For Women - Green",
@@ -519250,7 +519352,7 @@
         "price": 275.27
       }
     ],
-    "last_seen": 1796407369
+    "last_seen": 1796432465
   },
   "B0DFHMNPDP": {
     "title": "Pencil Case Be The Sunshine- PVC PM24020C",
@@ -519288,7 +519390,7 @@
         "price": 1071.53
       }
     ],
-    "last_seen": 1796407369
+    "last_seen": 1796432465
   },
   "B0D91VC9DL": {
     "title": "Lacoste Anna Pique Canvas Zip Clutch for Women, Noir Farine",
@@ -519339,8 +519441,8 @@
   "B0BNN1HMGM": {
     "title": "adidas RUN 2W MOB HD BLACK RUNNING OTHER BAG for Unisex size NS",
     "url": "https://www.amazon.eg/dp/B0BNN1HMGM",
-    "last_price": 604.3,
-    "lowest_price": 604.3,
+    "last_price": 589.35,
+    "lowest_price": 589.35,
     "highest_price": 619.25,
     "last_alerted_price": 619.25,
     "history": [
@@ -519351,9 +519453,13 @@
       {
         "timestamp": 1796050913,
         "price": 604.3
+      },
+      {
+        "timestamp": 1796432465,
+        "price": 589.35
       }
     ],
-    "last_seen": 1796407369
+    "last_seen": 1796432465
   },
   "B0DFHPGKZS": {
     "title": "Migo Kids School Backpack trolley removable full set Blue, 14-Inch Size",
@@ -519372,7 +519478,7 @@
         "price": 1035.47
       }
     ],
-    "last_seen": 1796407451
+    "last_seen": 1796432465
   },
   "B0DP2Y5KTH": {
     "title": "MADYOS Women's Elegant Glitter Soiree Handbag, SIZE 19 * 11, SILVER",
@@ -519391,7 +519497,7 @@
         "price": 522.0
       }
     ],
-    "last_seen": 1796407369
+    "last_seen": 1796432465
   },
   "B0CGMDD4VH": {
     "title": "Universal Minions Value Pack 5 in 1 -(Trolley) 18\"",
@@ -519414,7 +519520,7 @@
         "price": 1591.3
       }
     ],
-    "last_seen": 1796407444
+    "last_seen": 1796432465
   },
   "B0DFHNSFGX": {
     "title": "Migo Kids School Backpack trolley removable full set Pink, 16-Inch Size",
@@ -519437,7 +519543,7 @@
         "price": 1531.37
       }
     ],
-    "last_seen": 1796407451
+    "last_seen": 1796432465
   },
   "B07GTC3RBW": {
     "title": "Herschel Kid's Heritage Backpack, Fresh Salmon/Checkerboard Rubber, Youth 16L",
@@ -519460,7 +519566,7 @@
         "price": 1404.52
       }
     ],
-    "last_seen": 1796407451
+    "last_seen": 1796432465
   },
   "B0DBZW4RXP": {
     "title": "MUST Unisex Kids Art Luggage- Messenger Bag (pack of 1)",
@@ -519483,7 +519589,7 @@
         "price": 1596.15
       }
     ],
-    "last_seen": 1796407451
+    "last_seen": 1796432465
   },
   "B0DBHT786Z": {
     "title": "Cerruti 1881 CEPU05981M Genuine Leather Wallet for Men, Black",
@@ -519506,7 +519612,7 @@
         "price": 2859.84
       }
     ],
-    "last_seen": 1796407369
+    "last_seen": 1796432465
   },
   "B09R7TS753": {
     "title": "Coral High Kids Four Compartment School Backpack - Saks Pink Star Patterned",
@@ -519525,7 +519631,7 @@
         "price": 1499.26
       }
     ],
-    "last_seen": 1796407451
+    "last_seen": 1796432465
   },
   "B0GQSYQTNZ": {
     "title": "Crystal Wide Tape Clear 4.5cm (300m)",
@@ -519594,7 +519700,7 @@
         "price": 395.25
       }
     ],
-    "last_seen": 1796407390
+    "last_seen": 1796432477
   },
   "B0G4R5CGRX": {
     "title": "Sonix Clothing Labeling Gun 1000 Piece Set with 6 Needles",
@@ -519685,14 +519791,14 @@
         "price": 209.55
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432483
   },
   "B0D9NMXKTS": {
     "title": "8pcs Erasable Pens Blue Eraser Pen, 0.7mm Rub Out Pens with Eraser, Friction Pen with Rubber on the End for Kids Adults School Work Paperwork",
     "url": "https://www.amazon.eg/dp/B0D9NMXKTS",
-    "last_price": 126.23,
+    "last_price": 128.8,
     "lowest_price": 126.23,
-    "highest_price": 127.94,
+    "highest_price": 128.8,
     "last_alerted_price": 127.94,
     "history": [
       {
@@ -519702,9 +519808,13 @@
       {
         "timestamp": 1795793618,
         "price": 126.23
+      },
+      {
+        "timestamp": 1796432477,
+        "price": 128.8
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432477
   },
   "B0968WWB88": {
     "title": "E0071 set of 6 gradient pens assorted for craft, drawing - grey",
@@ -519723,7 +519833,7 @@
         "price": 29.05
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432477
   },
   "B0HGFRXH4S": {
     "title": "QUEST A5 Lined Notebook, 160 Pages, PU Leather, Black, Elastic & Pen Holder",
@@ -519787,7 +519897,7 @@
         "price": 18.43
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432477
   },
   "B003JYXCPE": {
     "title": "Staedtler 0.7mm Graphite Mechanical Pencil, Red",
@@ -519836,7 +519946,7 @@
         "price": 23.81
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432477
   },
   "B06XYVQBKC": {
     "title": "Naivete Mesh Fiber Car Seat and Chair Massage Back Lumbar Support Ventilate Cushion Pad (Multicolour) - Set of 2",
@@ -519856,17 +519966,21 @@
   "B0C71GKGB8": {
     "title": "Detectalia Desk and Document Organiser Tray, 3 Levels, Black, Folios A4, Desk Drawer, Filing Folders, Computer Desk, Drawer Organizer, Black Metal Mesh Material",
     "url": "https://www.amazon.eg/dp/B0C71GKGB8",
-    "last_price": 213.14,
+    "last_price": 214.61,
     "lowest_price": 213.14,
-    "highest_price": 213.14,
+    "highest_price": 214.61,
     "last_alerted_price": 213.14,
     "history": [
       {
         "timestamp": 1795789500,
         "price": 213.14
+      },
+      {
+        "timestamp": 1796432477,
+        "price": 214.61
       }
     ],
-    "last_seen": 1795816418
+    "last_seen": 1796432477
   },
   "B091C6NHVM": {
     "title": "Multifunction Tissue Box Cover Desktop Decor Organizer Tissue Holder Phone Remote Control Makeup Storage Office Supplies Packing Box, White",
@@ -519949,7 +520063,7 @@
         "price": 116.16
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432477
   },
   "B09233TZZW": {
     "title": "Leto Erasable Ink Pen - 12 Pieces, Blue",
@@ -519968,7 +520082,7 @@
         "price": 191.57
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432483
   },
   "B07D757BXQ": {
     "title": "MAS Document Tray 2 Levels Pمastic Transparent Model 827",
@@ -520074,7 +520188,7 @@
         "price": 38.88
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0H7SGBJ5V": {
     "title": "CC-9 Flexible Ruler 20cm Bendable Unbreakable Measuring Tool For Drawing Drafting School Office Supplies Clear Markings Easy Use",
@@ -520097,22 +520211,26 @@
         "price": 13.41
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432477
   },
   "B0CZLDBZLC": {
     "title": "Elmaayergy YL193939 Corrector Tape Durable Tool That Withstand Daily Use With Eco-Friendly Material",
     "url": "https://www.amazon.eg/dp/B0CZLDBZLC",
-    "last_price": 23.75,
-    "lowest_price": 23.75,
+    "last_price": 23.43,
+    "lowest_price": 23.43,
     "highest_price": 23.75,
     "last_alerted_price": 23.75,
     "history": [
       {
         "timestamp": 1795789508,
         "price": 23.75
+      },
+      {
+        "timestamp": 1796432483,
+        "price": 23.43
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432483
   },
   "B0BTYS3ZYV": {
     "title": "Zollyss Desk Drawer Organizer Trays Various Size Bathroom Drawer Tray Dividers Plastic Vanity Organizers Storage Bins for Makeup Dresser Kitchen Office (Clear) (6 PCS)",
@@ -520184,7 +520302,7 @@
         "price": 21.04
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0DJFX8XV2": {
     "title": "MultiOffice A3 Paper, 80gsm, 500 Sheets - Perfect for Printing and Copying",
@@ -520203,7 +520321,7 @@
         "price": 391.26
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0BDVTVCMD": {
     "title": "3A Washi Masking Colorful Craft Tape Pack Of 6 Tape - Multi Color",
@@ -520252,7 +520370,7 @@
         "price": 30.77
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0CZLCKNRR": {
     "title": "Elmaayergy YL193939 Corrector Tape Durable Tool That Withstand Daily Use With Eco-Friendly Material",
@@ -520271,7 +520389,7 @@
         "price": 21.07
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0F1ZS3QYV": {
     "title": "A6 Notebook, 160 Pages Lined Pocket Notebook, Small Leather Notebook, Pocket Size for Women, Men, Work, Office, School, A6 Notepad with Pen Holder, 9.5 x 14.5 cm",
@@ -520313,7 +520431,7 @@
         "price": 305.78
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0DC6D8S9Y": {
     "title": "Extra Line University Notebook Stapled Graph 60 Sheets Coated Cover A4",
@@ -520328,7 +520446,7 @@
         "price": 21.25
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0026M9VBY": {
     "title": "Pilot BOARD MARKER CHISEL GREEN WITH CARTRIDGE WBMA-VBM-MC-G-BG",
@@ -520347,7 +520465,7 @@
         "price": 56.1
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0FM3QMX4H": {
     "title": "Extra Line University Notebook Stapled Ruled 100 Sheets Girl Design Coated Cover A4",
@@ -520366,22 +520484,26 @@
         "price": 31.1
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B0DZPBM5LC": {
     "title": "ALLboards Cork Board Frameless 60 x 40 cm",
     "url": "https://www.amazon.eg/dp/B0DZPBM5LC",
-    "last_price": 375.52,
-    "lowest_price": 375.52,
+    "last_price": 371.47,
+    "lowest_price": 371.47,
     "highest_price": 375.52,
     "last_alerted_price": 375.52,
     "history": [
       {
         "timestamp": 1795789518,
         "price": 375.52
+      },
+      {
+        "timestamp": 1796432483,
+        "price": 371.47
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0H9FBHMDZ": {
     "title": "Camel LUB001 Two-Tier Compartment Lunch Box with Transparent Lid, 5 Pieces - Pink",
@@ -520404,7 +520526,7 @@
         "price": 128.0
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432491
   },
   "B0GGBQG44G": {
     "title": "GP-5000 Universal Fast Adhesive, Super Glow Rocket, 20g",
@@ -520465,7 +520587,7 @@
         "price": 16.72
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B0H6JHNB7L": {
     "title": "Deli T111 A4 Heat Laminating Machine with Gift Wrapping Sheets, White/Black",
@@ -520484,7 +520606,7 @@
         "price": 1514.62
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B0GJQ78BNY": {
     "title": "20cm x 11mm Long Clear Glue Sticks for Glue Gun – Strong Glue for DIY Crafts, Wood, Paper, Fabric (10)",
@@ -520508,17 +520630,21 @@
   "B0FD92S4LJ": {
     "title": "Mintra Paper Soup 500 sheets white",
     "url": "https://www.amazon.eg/dp/B0FD92S4LJ",
-    "last_price": 45.53,
+    "last_price": 46.38,
     "lowest_price": 45.53,
-    "highest_price": 45.53,
+    "highest_price": 46.38,
     "last_alerted_price": 45.53,
     "history": [
       {
         "timestamp": 1795789520,
         "price": 45.53
+      },
+      {
+        "timestamp": 1796432491,
+        "price": 46.38
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B0CT3BKFYR": {
     "title": "Kienlix 10 Pcs Drawer Organizer plastic Trays Storage Tray for Makeup, Jewelries, Utensils in Bedroom Dresser, Office and Kitchen (10 Pcs Drawer)",
@@ -520579,7 +520705,7 @@
         "price": 70.03
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B00U7YZIOC": {
     "title": "Prima Solo Ball Point Pens Fine, Fluid Ink 0.7 mm Pack of 24 Pcs - Red",
@@ -520636,7 +520762,7 @@
         "price": 22.28
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432491
   },
   "B08G4RGG4V": {
     "title": "GDMINLO Cork Board Bulletin Board, 15.7\"X 12\" pin Boards for Walls, Oak Wood Finish Frame, Wall Mounted Cork Board for Office Home and School(Pins, Eye Bolts, gaskets, Screws)",
@@ -520716,7 +520842,7 @@
         "price": 23.49
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B00APVDW6I": {
     "title": "deli Quality metal drafting compasses - Assorted colors",
@@ -520766,7 +520892,7 @@
         "price": 70.63
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0GPXXKL6Y": {
     "title": "Wireless Bluetooth For (TWS) earbuds pro 2 with built-in microphone and noise cancellation, touch controls, comfortable in-ear design with fast charging case, compatible with iPhone, white.",
@@ -520846,7 +520972,7 @@
         "price": 736.36
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B0H5KDLK7M": {
     "title": "REDMI Watch 6 Lite Smartwatch with 1.96-Inch AMOLED Display, Built-in GPS, Bluetooth Calling, 18-Day Battery Life, Heart Rate and SpO2 Monitoring, 5ATM Water Resistance - Black",
@@ -520907,7 +521033,7 @@
         "price": 59.7
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B088PYG315": {
     "title": "Aula S20 3200 Dpi LED Macro Gaming Mouse - Black",
@@ -520945,7 +521071,7 @@
         "price": 199.7
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B09GNZRFZ6": {
     "title": "Female to Female Jumper Wire 1 Pin (10cm)",
@@ -520960,7 +521086,7 @@
         "price": 25.2
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0HCYZKWS8": {
     "title": "Wireless Earhook Bluetooth Headset, HD Microphone, Comfortable to Wear, Suitable for Calling, Driving, Work, Sports",
@@ -521040,7 +521166,7 @@
         "price": 40.42
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0F211JQZN": {
     "title": "ATTACK SHARK L80PRO Wireless Gaming Headset, Adjustable Dual Mics, Lightweight Headset with 20ms Low Latency, 40mm Drivers,3 Modes (2.4G/Bluetooth/Wired) for PC/PS/XBOX (White)(1 Year Warranty)",
@@ -521059,7 +521185,7 @@
         "price": 1985.89
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B0FT91P9XK": {
     "title": "Plokama PK-996 Adjustable Height Aluminum Alloy Tripod Stand with Remote Control Compatible with All Smartphones Selfie Shooting, Ring Light Holder for GoPro and Camera, Light Stand - Black",
@@ -521093,7 +521219,7 @@
         "price": 39.0
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0CW75T7V8": {
     "title": "Next store Compatible with iPhone 14 Pro Max Case, Liquid Silicone Case, Full Body Protective Cover, Shockproof, Slim Phone Case, Anti-Scratch Soft Microfiber Lining (Burgundy)",
@@ -521189,7 +521315,7 @@
         "price": 1107.35
       }
     ],
-    "last_seen": 1796407620
+    "last_seen": 1796432517
   },
   "B0DY6P43KW": {
     "title": "Chinese Chopsticks, Natural Reusable Smooth Style Decorated Set of 5 Pairs, For Sushi, Noodles, Ramen, Chinese Food",
@@ -521242,7 +521368,7 @@
         "price": 17.0
       }
     ],
-    "last_seen": 1796407621
+    "last_seen": 1796432517
   },
   "B08YNM5PJ8": {
     "title": "Wooden Crepe Maker",
@@ -521310,7 +521436,7 @@
         "price": 56.91
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432534
   },
   "B08X6264BW": {
     "title": "Mienta Chopper 1000 Watt CH-643",
@@ -521348,7 +521474,7 @@
         "price": 34.82
       }
     ],
-    "last_seen": 1796407620
+    "last_seen": 1796432517
   },
   "B0BVKNNX74": {
     "title": "Metal Trolley Circle Turbo 4 Unit With Wheels -Black-Size:L79*W30cm",
@@ -521472,7 +521598,7 @@
         "price": 30.79
       }
     ],
-    "last_seen": 1796407621
+    "last_seen": 1796432524
   },
   "B0C1F3NWJD": {
     "title": "Transparent Plastic Spoons - 50 PCS",
@@ -521514,7 +521640,7 @@
         "price": 72.09
       }
     ],
-    "last_seen": 1796407621
+    "last_seen": 1796432517
   },
   "B0BCZ64NTS": {
     "title": "Nish 12 Piece Clear Color Dish Holder (Large)",
@@ -521541,7 +521667,7 @@
         "price": 28.31
       }
     ],
-    "last_seen": 1796407621
+    "last_seen": 1796432524
   },
   "B0FL7ZJKXY": {
     "title": "Tank Quencher, 1200ml, Stainless Steel Bottle, BPA free, Insulated, Leakproof - Flora",
@@ -521591,7 +521717,7 @@
         "price": 26.27
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432525
   },
   "B0FVW74198": {
     "title": "Eco cup 40 oz Thermal Mug with Straw and Handle, 1200 ml Coffee Mug To Go, Double-Walled Stainless Steel Vacuum Insulated Mug with Lid, Portable Car Mug for Hot and Cold Drinks (Black)",
@@ -521644,7 +521770,7 @@
         "price": 85.55
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432525
   },
   "B07SB18PRQ": {
     "title": "Silicone Cupcake Mold, Muffin and Cupcake Mold, Round Non-Stick 480F Heat Resistant Baking Mold, Food Grade Baking Mold58417 (12 Pack)",
@@ -521682,7 +521808,7 @@
         "price": 678.02
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432525
   },
   "B0B5PHLHW1": {
     "title": "elyassin Cupcake butter paper set, 28 Pieces - Assorted",
@@ -521702,8 +521828,8 @@
   "B0HFXC792C": {
     "title": "OVA Clear Glass Tumbler Cup – Elegant Thick Base Drinking Glass for Tea, Coffee, Juice, Water and Cold Beverages – Reusable Transparent Glass Cup for Home, Office and Everyday Serving (1)",
     "url": "https://www.amazon.eg/dp/B0HFXC792C",
-    "last_price": 15.03,
-    "lowest_price": 15.03,
+    "last_price": 14.76,
+    "lowest_price": 14.76,
     "highest_price": 15.3,
     "last_alerted_price": 15.3,
     "history": [
@@ -521714,9 +521840,13 @@
       {
         "timestamp": 1796082216,
         "price": 15.03
+      },
+      {
+        "timestamp": 1796432525,
+        "price": 14.76
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432525
   },
   "B0H6V1NH4V": {
     "title": "Fresh 5-in-1 Turkish Coffee Machine FCM-500TMA, 500W, 6 Cups, Auto Shut-Off, Black",
@@ -521769,7 +521899,7 @@
         "price": 246.5
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432525
   },
   "B085YH54H9": {
     "title": "Nespresso Gran lattissima Black Coffee Machine",
@@ -521981,7 +522111,7 @@
         "price": 100.76
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432525
   },
   "B0FKBV9WH4": {
     "title": "Porcelain Art Folio Coffee Serving 12-Pieces Set, Biege",
@@ -522057,7 +522187,7 @@
         "price": 31.85
       }
     ],
-    "last_seen": 1796407629
+    "last_seen": 1796432534
   },
   "B0DRDD72JN": {
     "title": "Happy Home Silicone Collapsible Cup for Travel, 350ml Foldable Travel Mug with Lids Reusable Portable Bottle for Gym, Outdoor and Camping (Pink)",
@@ -522076,7 +522206,7 @@
         "price": 95.74
       }
     ],
-    "last_seen": 1796407629
+    "last_seen": 1796432534
   },
   "B0DDDL7FDT": {
     "title": "84 * 32.5cm Kitchen Aluminum Foil Cooking Frying Pan Oil Splash Screen Cover Wrinkle Anti Splatter Shield Guard Aluminium Foil Folding Gas Cooker Protector",
@@ -522148,7 +522278,7 @@
         "price": 638.4
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432526
   },
   "B08PK9HZY9": {
     "title": "Water Bottle with LED Temperature Display,Double Walled Vacuum Insulated Water Bottle,Stainless Steel Sports AutomotiveTravel Mug,BPA-free Leak Proof Keep Cold and Keep Warm 12H",
@@ -522247,7 +522377,7 @@
         "price": 230.15
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432526
   },
   "B0H56135HS": {
     "title": "Next Store Double Stainless Steel Frying Pan (2 Handles) with Pyrex Thermal Lid and Titanium Coating Anti Scratch - Perfect Heat Distribution (Size 30)",
@@ -523575,7 +523705,7 @@
         "price": 64.63
       }
     ],
-    "last_seen": 1796407638
+    "last_seen": 1796432534
   },
   "B0G3XL9T9Y": {
     "title": "SMART FIT®-1L1I979OO0 Fox 80 Handle Whistle",
@@ -523677,7 +523807,7 @@
         "price": 2530.45
       }
     ],
-    "last_seen": 1796222077
+    "last_seen": 1796432444
   },
   "B0FF97HCGH": {
     "title": "Foldable 5-in-1 Pilates Reformer Board with Abdominal Trainer – Multi-Purpose Portable Pilates Machine for Home Gym, Full Body Workout Equipment for Beginners & Advanced Users",
@@ -524992,7 +525122,7 @@
         "price": 1266.5
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0D2G5RRDC": {
     "title": "Max Plast rectangle Food Container Set of 3 Different Sizes (250-500- 900 ml) - Multi Color",
@@ -526303,22 +526433,26 @@
         "price": 4247.33
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B0BGFDWG18": {
     "title": "Reebok womens DMX COMFORT +",
     "url": "https://www.amazon.eg/dp/B0BGFDWG18",
-    "last_price": 2292.05,
-    "lowest_price": 2292.05,
+    "last_price": 2232.36,
+    "lowest_price": 2232.36,
     "highest_price": 2292.05,
     "last_alerted_price": 2292.05,
     "history": [
       {
         "timestamp": 1795793593,
         "price": 2292.05
+      },
+      {
+        "timestamp": 1796432446,
+        "price": 2232.36
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432446
   },
   "B0HFHKBJZV": {
     "title": "CARINA Womens Padded Bra with Lace Bra (pack of 1)",
@@ -526382,12 +526516,12 @@
         "price": 369.0
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B09381LZWT": {
     "title": "Multi Office A4 Size Copy Paper 80 gm. Pack of 500 Sheets, pack may vary",
     "url": "https://www.amazon.eg/dp/B09381LZWT",
-    "last_price": 162.0,
+    "last_price": 153.0,
     "lowest_price": 153.0,
     "highest_price": 162.0,
     "last_alerted_price": 153.0,
@@ -526407,9 +526541,13 @@
       {
         "timestamp": 1795962634,
         "price": 162.0
+      },
+      {
+        "timestamp": 1796432477,
+        "price": 153.0
       }
     ],
-    "last_seen": 1796222205
+    "last_seen": 1796432477
   },
   "B0DD7Q6VZN": {
     "title": "3A Large Plastic Adhesive Tape Cutter - Blue and Orange 4808",
@@ -526473,7 +526611,7 @@
         "price": 15.19
       }
     ],
-    "last_seen": 1796407405
+    "last_seen": 1796432491
   },
   "B0D82BT1ST": {
     "title": "Fujifilm Instax Mini Link 3 Smartphone Printer - Rose Pink",
@@ -526492,7 +526630,7 @@
         "price": 6419.52
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B0C412ZHX2": {
     "title": "Raion Hole Punch Heavy Duty Metal 2 Holes 160 Sheets Black Model 1620.",
@@ -526640,7 +526778,7 @@
         "price": 55.04
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432525
   },
   "B0CL7JNPND": {
     "title": "Tramontina Plenus 6-Piece Knife Set, Stainless Steel Kitchen Knives, Ergonomic Handles, Everyday Home Cooking",
@@ -526976,13 +527114,13 @@
         "price": 36.55
       }
     ],
-    "last_seen": 1796407405
+    "last_seen": 1796432491
   },
   "B00OHNX8LY": {
     "title": "Bali Blinds Eagle Business Card Box - Black",
     "url": "https://www.amazon.eg/dp/B00OHNX8LY",
-    "last_price": 34.71,
-    "lowest_price": 34.71,
+    "last_price": 34.26,
+    "lowest_price": 34.26,
     "highest_price": 35.17,
     "last_alerted_price": 35.17,
     "history": [
@@ -526993,9 +527131,13 @@
       {
         "timestamp": 1796041793,
         "price": 34.71
+      },
+      {
+        "timestamp": 1796432491,
+        "price": 34.26
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432491
   },
   "B0DYJTTJD5": {
     "title": "Amzpas 22 mm Bracelet for Xiaomi Redmi Watch 5 Active/5 Lite Strap, Metal Stainless Steel Mesh Replacement Wristbands for Redmi Watch 5 Lite/5 Active",
@@ -527158,7 +527300,7 @@
         "price": 508.5
       }
     ],
-    "last_seen": 1796407637
+    "last_seen": 1796432534
   },
   "B0DKX3SFTQ": {
     "title": "EZVIZ CP1 Pro 3MP Indoor Wi-Fi Security Camera, 360° Pan & Tilt – White",
@@ -527408,7 +527550,7 @@
         "price": 20.76
       }
     ],
-    "last_seen": 1796407419
+    "last_seen": 1796432477
   },
   "B0CSWBN51C": {
     "title": "Glass Honey Pouring Pot with Stainless Steel Dispenser, Honeycomb Shaped, 400ml, Perfect for Serving Drinks",
@@ -527582,7 +527724,7 @@
         "price": 24333.51
       }
     ],
-    "last_seen": 1796407637
+    "last_seen": 1796432534
   },
   "B004PR3QP0": {
     "title": "Rapid EC 10 Sheet Hole Punch - Blue",
@@ -529106,7 +529248,7 @@
         "price": 51.17
       }
     ],
-    "last_seen": 1796407637
+    "last_seen": 1796432534
   },
   "B08Y8YWVST": {
     "title": "Heller MAV 2513 T Oil Heater, 13 Fins, 3 Heating Settings",
@@ -530229,7 +530371,7 @@
         "price": 4665.66
       }
     ],
-    "last_seen": 1796407438
+    "last_seen": 1796432477
   },
   "B0D843RM39": {
     "title": "Osram 9006 Night Breaker laser 150% Headlight Bulbs kit For Cars",
@@ -533524,7 +533666,7 @@
         "price": 891.11
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B07L9DWTG3": {
     "title": "adidas boxing gloves - black and gold, 10 oz",
@@ -533548,8 +533690,8 @@
   "B01GG2PHPI": {
     "title": "city star sport Taekwondo Elbow And Shin Guard Protector, S, With Non-Toxic, Lon",
     "url": "https://www.amazon.eg/dp/B01GG2PHPI",
-    "last_price": 447.82,
-    "lowest_price": 447.82,
+    "last_price": 439.2,
+    "lowest_price": 439.2,
     "highest_price": 456.45,
     "last_alerted_price": 456.45,
     "history": [
@@ -533560,9 +533702,13 @@
       {
         "timestamp": 1796016822,
         "price": 447.82
+      },
+      {
+        "timestamp": 1796432453,
+        "price": 439.2
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B0F7J2VFLP": {
     "title": "Rider mens RIDER STREET CITY THONG AD Slipers",
@@ -533841,7 +533987,7 @@
         "price": 4461.01
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B0CQKJG4PD": {
     "title": "JACK & JONES Men's Kane Frederiksberg sweatpants (pack of 1)",
@@ -533891,17 +534037,21 @@
   "B0DHSN3MXF": {
     "title": "adidas Unisex Front Court Shoes SHOES - LOW (NON FOOTBALL)",
     "url": "https://www.amazon.eg/dp/B0DHSN3MXF",
-    "last_price": 2464.15,
+    "last_price": 2476.55,
     "lowest_price": 2464.15,
-    "highest_price": 2464.15,
+    "highest_price": 2476.55,
     "last_alerted_price": 2464.15,
     "history": [
       {
         "timestamp": 1795836663,
         "price": 2464.15
+      },
+      {
+        "timestamp": 1796432453,
+        "price": 2476.55
       }
     ],
-    "last_seen": 1795836900
+    "last_seen": 1796432453
   },
   "B0F796SRYN": {
     "title": "Flash Kids Roller Skates with Protective Gear Set, 1 Rows model 2025-2026",
@@ -537677,8 +537827,8 @@
   "B0DHZTQRC4": {
     "title": "adidas mens PARK ST 2.0 SHOES",
     "url": "https://www.amazon.eg/dp/B0DHZTQRC4",
-    "last_price": 2078.46,
-    "lowest_price": 2078.46,
+    "last_price": 2040.77,
+    "lowest_price": 2040.77,
     "highest_price": 2116.15,
     "last_alerted_price": 2116.15,
     "history": [
@@ -537689,9 +537839,13 @@
       {
         "timestamp": 1796111354,
         "price": 2078.46
+      },
+      {
+        "timestamp": 1796432453,
+        "price": 2040.77
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B0F2FRY479": {
     "title": "adidas WOMEN BARREDA",
@@ -537736,7 +537890,7 @@
         "price": 3698.27
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B0D5BRZHYV": {
     "title": "Reebok womens CLUB C 85 Sneaker",
@@ -538767,7 +538921,7 @@
         "price": 697.0
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B0FGVTYNDX": {
     "title": "Skechers mens BOBS B FLEX HI Sneaker",
@@ -538910,7 +539064,7 @@
         "price": 556.3
       }
     ],
-    "last_seen": 1796222100
+    "last_seen": 1796432453
   },
   "B0BYZZL8CW": {
     "title": "Andora Mens 35S23M33901 Shirt",
@@ -539329,17 +539483,21 @@
   "B0F898VYJB": {
     "title": "Papillion Girls Casual Base Layer Bottom Cotton Underwear Short",
     "url": "https://www.amazon.eg/dp/B0F898VYJB",
-    "last_price": 86.79,
-    "lowest_price": 86.79,
+    "last_price": 86.09,
+    "lowest_price": 86.09,
     "highest_price": 86.79,
     "last_alerted_price": 86.79,
     "history": [
       {
         "timestamp": 1795836962,
         "price": 86.79
+      },
+      {
+        "timestamp": 1796432453,
+        "price": 86.09
       }
     ],
-    "last_seen": 1795928237
+    "last_seen": 1796432453
   },
   "B0D1R891HC": {
     "title": "ASTK Womens FLARE Jeans",
@@ -540085,7 +540243,7 @@
         "price": 58.0
       }
     ],
-    "last_seen": 1796407432
+    "last_seen": 1796432477
   },
   "B0C3HMD4SY": {
     "title": "artline SHCHIHATA XSTAMPER QUIX NAME STAMP 13 MM BLUE MODEL QN32",
@@ -542101,7 +542259,7 @@
         "price": 322.38
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0C2CPS9YB": {
     "title": "WIWU TWS12 Pure Sound TWS Airbuds, Pure Bass HF sound true wireless stereo, Smart voice assistant, Tap function, Bluetooth version 5.3 - Black",
@@ -542181,7 +542339,7 @@
         "price": 2374.34
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0DFWVWX1Q": {
     "title": "Al Harafish Najuib Mahfouz Book, Arabic Paperback, Dar Al Shorouk",
@@ -542249,7 +542407,7 @@
         "price": 184.07
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B095SCDRC6": {
     "title": "Compatible For Huawei Band 6 Replacement Band, AWADUO Replacement Silicone Wrist Strap Band For Huawei Band 6/ Honor Band ..., Unisex",
@@ -542329,7 +542487,7 @@
         "price": 3708.94
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0DHDCLNDN": {
     "title": "Next Store Silicone Case Compatible with iPhone 14 - Perfect Protection and Stylish Design, Compatible with Wireless Charging, Protects Against Bumps and Scratches (Light Pink)",
@@ -544417,7 +544575,7 @@
         "price": 304.29
       }
     ],
-    "last_seen": 1796407629
+    "last_seen": 1796432534
   },
   "B09GRWNWQ8": {
     "title": "SKY-TOUCH Espresso Tamper, Coffee Machine Stainless Steel Base and Handle Heavy Duty Solid Espresso Coffee Bean Tamper",
@@ -544440,7 +544598,7 @@
         "price": 235.39
       }
     ],
-    "last_seen": 1796407638
+    "last_seen": 1796432534
   },
   "B0C1BZ14ZQ": {
     "title": "PARACITY Coffee Thermos with Infuser, 304 stainless steel Insulated Bottles Black",
@@ -544601,8 +544759,8 @@
   "B08X63H33B": {
     "title": "Zahran Classic Oven Dish with Handles, Size 22 cm, Stainless Steel - 330010222",
     "url": "https://www.amazon.eg/dp/B08X63H33B",
-    "last_price": 1093.72,
-    "lowest_price": 1093.72,
+    "last_price": 1070.08,
+    "lowest_price": 1070.08,
     "highest_price": 1117.36,
     "last_alerted_price": 1117.36,
     "history": [
@@ -544613,9 +544771,13 @@
       {
         "timestamp": 1796111701,
         "price": 1093.72
+      },
+      {
+        "timestamp": 1796432534,
+        "price": 1070.08
       }
     ],
-    "last_seen": 1796407638
+    "last_seen": 1796432534
   },
   "B0FXY5CL8D": {
     "title": "طقم عشاء بورسلين تركي ورد عدد 18 قطعة (عدد 6 طبق غويط وسط + عدد 6 طبق مسطح وسط + عدد 6 طبق مسطح كبير) H&k Art",
@@ -546658,7 +546820,7 @@
         "price": 1840.71
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432445
   },
   "B0GYLNDQQ8": {
     "title": "El Helal & Star |Bathroom Trolley 4 Levels Brown",
@@ -546727,17 +546889,21 @@
   "B0D637CZWL": {
     "title": "Lifewit Large Silverware Drawer Organizer, Expandable to 36 Inches Wide, BPA Free Plastic Utensil Tray for Kitchen, Adjustable Flatware and Cutlery Holder for Spoons Forks Knives, Black",
     "url": "https://www.amazon.eg/dp/B0D637CZWL",
-    "last_price": 295.6,
+    "last_price": 304.27,
     "lowest_price": 295.6,
-    "highest_price": 295.6,
+    "highest_price": 304.27,
     "last_alerted_price": 295.6,
     "history": [
       {
         "timestamp": 1795856114,
         "price": 295.6
+      },
+      {
+        "timestamp": 1796432526,
+        "price": 304.27
       }
     ],
-    "last_seen": 1796144770
+    "last_seen": 1796432526
   },
   "B0DY2PB7RB": {
     "title": "WHOOP Life – 12-Month Membership – MG Device – Health & Fitness Tracker – Blood Pressure Insights, Activity Tracking – ECG Software – 14+ Days Battery Life",
@@ -547084,7 +547250,7 @@
         "price": 602.1
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B0F889ZMC5": {
     "title": "TP-Link Tapo Smart IR & IoT Hub, All-in-One Infrared Remote Control, Matter-Certified, Superior Compatibility, Easy Pair, Location Control, Offline Control, Voice Control, (Tapo H110)",
@@ -547201,7 +547367,7 @@
         "price": 28.38
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B0FD7XGHHD": {
     "title": "Soltip Dispenser - Cutter and Tape Holder Assorted Color",
@@ -547352,7 +547518,7 @@
         "price": 133.55
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B00LPD420A": {
     "title": "Sky Glory Calligraphy Fountain Pen Set 6 Leads -No: 606P",
@@ -547601,7 +547767,7 @@
         "price": 2349.66
       }
     ],
-    "last_seen": 1796222091
+    "last_seen": 1796432453
   },
   "B0G1HVSS6R": {
     "title": "Oraimo OCD-118MCL 3-in-1 Fast Charging Data Cable - Black",
@@ -547635,7 +547801,7 @@
         "price": 540.0
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0FG2XCKDX": {
     "title": "New 2025 T800 Ultra Smart Watch Elegant Design, HD Touch Screen, Heart Rate, Fitness Tracker, spo2, Calls, Sport, Music, Wireless Charging | IOS, android for men, women (Black + Orange Strap)",
@@ -547673,7 +547839,7 @@
         "price": 233.54
       }
     ],
-    "last_seen": 1796407620
+    "last_seen": 1796432517
   },
   "B0BWK63G3S": {
     "title": "hanso Stainless Steel Water Bottles, Reusable Metal Sports Water Bottles for Camping, Gym, Keeps Drinks Hot and Cold, Double Wall Vacuum Insulated, BPA Free, 500ml, Black",
@@ -550936,7 +551102,7 @@
         "price": 139.6
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432491
   },
   "B0C4K16ZC3": {
     "title": "سلة مهملات بغطاء مترجح من الياسين، 3 لتر - الوان متنوعه",
@@ -551296,7 +551462,7 @@
         "price": 1020.6
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B07YCJX6M9": {
     "title": "Aimtel Bracelet Compatible with Huawei Watch GT 4/GT3/GT 2 46 mm & 3, 22 mm Stainless Steel Metal Replacement Strap for GT 2e/GT 2 Pro/Active",
@@ -552039,7 +552205,7 @@
         "price": 172.01
       }
     ],
-    "last_seen": 1796407637
+    "last_seen": 1796432534
   },
   "B0B66XRJ39": {
     "title": "Vege-cutter1x20 multifunctional vegetable grater fruit vegetable slicer easy clean 4 in 1 adjustable handheld vegetable slicer spiral drum slicer assorted, 1x20",
@@ -553709,7 +553875,7 @@
         "price": 34.27
       }
     ],
-    "last_seen": 1796407637
+    "last_seen": 1796432534
   },
   "B0D45H5GLT": {
     "title": "Manzia Pcs Weight Lifting Sports Chalk Sports Powder Blocks Anti Slip Gymnastics Climbing Fitness Training",
@@ -553942,7 +554108,7 @@
         "price": 140.96
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432525
   },
   "B0B917VQCG": {
     "title": "Expandable Multi-Rotary Organizer Rack (4 Layers, Pink)",
@@ -554070,7 +554236,7 @@
         "price": 28.76
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B01L93HNCY": {
     "title": "Fresh Plastic Kettle, 1.7 Liter Capacity, White",
@@ -554304,17 +554470,21 @@
   "B07NF1C183": {
     "title": "USB Printer Cable - 1.5 Meter",
     "url": "https://www.amazon.eg/dp/B07NF1C183",
-    "last_price": 28.9,
-    "lowest_price": 28.9,
+    "last_price": 28.76,
+    "lowest_price": 28.76,
     "highest_price": 28.9,
     "last_alerted_price": 28.9,
     "history": [
       {
         "timestamp": 1796003911,
         "price": 28.9
+      },
+      {
+        "timestamp": 1796432504,
+        "price": 28.76
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B0CBQF8ZBR": {
     "title": "Generic [50 PCs Pack-C1A] Tea and Coffee 7 Ounces paper cups Leakproof Medium modern design for hot drinks, Pemium Quality heavy paper cups for cafe, restaurant, party, birthday events (Modern)",
@@ -554514,7 +554684,7 @@
         "price": 179.13
       }
     ],
-    "last_seen": 1796407629
+    "last_seen": 1796432534
   },
   "B0CH8CPK5M": {
     "title": "طقم ليد سياره من GPNE R4 9006 اضاءه قوي جدا",
@@ -557487,7 +557657,7 @@
         "price": 2102.9
       }
     ],
-    "last_seen": 1796222068
+    "last_seen": 1796432438
   },
   "B0FMQ5BCV6": {
     "title": "Andora Mens Long Sleeves Half High Collar Pullover Sweater",
@@ -557607,7 +557777,7 @@
         "price": 14.25
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432477
   },
   "B08QFB5KVS": {
     "title": "Bisector Mouse Pad, RGB Gaming Mouse Pad, 14 Modes Led Extended Mousepad, Large Mouse Pad with 31.511.8 inch, RGB Mouse pad with Non-Slip Base, Extra Large Soft Computer Keyboard Mouse Pads",
@@ -557720,7 +557890,7 @@
         "price": 1309.0
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B098RGKLJQ": {
     "title": "Azhar Print & Copy Paper (A4,80g, 500 Papers)",
@@ -557774,17 +557944,21 @@
   "B0F4M1TW15": {
     "title": "500ml Insulated Water Bottle BPA Free, Stainless Steel Water Bottle for Cold & Hot Drinks, Double Wall, Leakproof for Outdoor, School and Work (Hot Pink) (Red)",
     "url": "https://www.amazon.eg/dp/B0F4M1TW15",
-    "last_price": 132.02,
-    "lowest_price": 132.02,
+    "last_price": 129.71,
+    "lowest_price": 129.71,
     "highest_price": 132.02,
     "last_alerted_price": 132.02,
     "history": [
       {
         "timestamp": 1796050979,
         "price": 132.02
+      },
+      {
+        "timestamp": 1796432534,
+        "price": 129.71
       }
     ],
-    "last_seen": 1796407637
+    "last_seen": 1796432534
   },
   "B0DM9SDN9C": {
     "title": "KM TECHNOLOGY KzaMiza Compatible with Anker Soundcore R50i NC/Anker P30i Case Cover, Soft Silicone Shockproof Protective Case Wireless Earbuds with Carabiner, Front LED Visible - Black",
@@ -557938,7 +558112,7 @@
         "price": 48.2
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B07XNP2KKK": {
     "title": "ivoler Laptop Stand, Adjustable Aluminum Laptop Computer Stand Tablet Stand,Ergonomic Foldable Portable Desktop Holder Compatible with MacBook Air Pro ，Starlight Silver",
@@ -557973,17 +558147,21 @@
   "B0FZ935W4V": {
     "title": "Shannon dossier 220 grams silver heel premium quality file for storage and archiving size 25×35 cm green",
     "url": "https://www.amazon.eg/dp/B0FZ935W4V",
-    "last_price": 18.19,
-    "lowest_price": 18.19,
+    "last_price": 18.05,
+    "lowest_price": 18.05,
     "highest_price": 18.19,
     "last_alerted_price": 18.19,
     "history": [
       {
         "timestamp": 1796059231,
         "price": 18.19
+      },
+      {
+        "timestamp": 1796432483,
+        "price": 18.05
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0HHZZ7JKX": {
     "title": "Wireless Earbuds Bluetooth Earbuds with Charging Case, Noise Cancelling, IPX5 Waterproof, Touch Control, Built-in Mic, Compatible with iPhone and Android, White",
@@ -558322,17 +558500,21 @@
   "B09K6FTTWL": {
     "title": "El Helal & Star | Palm Basket Gray",
     "url": "https://www.amazon.eg/dp/B09K6FTTWL",
-    "last_price": 41.1,
-    "lowest_price": 41.1,
+    "last_price": 40.21,
+    "lowest_price": 40.21,
     "highest_price": 41.1,
     "last_alerted_price": 41.1,
     "history": [
       {
         "timestamp": 1796082039,
         "price": 41.1
+      },
+      {
+        "timestamp": 1796432477,
+        "price": 40.21
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432477
   },
   "B099QK9DRP": {
     "title": "24PCS Hot Glue Sticks, Clear, 11mm*100mm, Trigger Style",
@@ -558502,17 +558684,21 @@
   "B0C8NC6D23": {
     "title": "Gel Seat Cushion, Honeycomb Thick Gel Cushion Soft Sitter Cushion Relieve Pressure Back Coccyx Cushions Seat For Car Office Wheelchair Home Chair Kit",
     "url": "https://www.amazon.eg/dp/B0C8NC6D23",
-    "last_price": 171.56,
-    "lowest_price": 171.56,
+    "last_price": 168.45,
+    "lowest_price": 168.45,
     "highest_price": 171.56,
     "last_alerted_price": 171.56,
     "history": [
       {
         "timestamp": 1796082173,
         "price": 171.56
+      },
+      {
+        "timestamp": 1796432477,
+        "price": 168.45
       }
     ],
-    "last_seen": 1796407390
+    "last_seen": 1796432477
   },
   "B0DPDVZ8T7": {
     "title": "Dopamine Mechanical Pencil 0.7 mm Black Model BK-231",
@@ -558527,7 +558713,7 @@
         "price": 35.73
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432477
   },
   "B0CHSGSC69": {
     "title": "S&A Frame Aluminum Magnetic Whiteboard 45x60cm AM102",
@@ -558562,9 +558748,9 @@
   "B09Q66FQPK": {
     "title": "Portal Punch Me Anti Stress",
     "url": "https://www.amazon.eg/dp/B09Q66FQPK",
-    "last_price": 60.86,
+    "last_price": 61.8,
     "lowest_price": 57.48,
-    "highest_price": 60.86,
+    "highest_price": 61.8,
     "last_alerted_price": 57.48,
     "history": [
       {
@@ -558574,9 +558760,13 @@
       {
         "timestamp": 1796407405,
         "price": 60.86
+      },
+      {
+        "timestamp": 1796432491,
+        "price": 61.8
       }
     ],
-    "last_seen": 1796407405
+    "last_seen": 1796432491
   },
   "B091KL1LGB": {
     "title": "AC/DC Charger Voltage - 6 Volts 1 Ampere",
@@ -558990,17 +559180,21 @@
   "B0G2Y6HBMW": {
     "title": "adidas MEN FIGC DNA TEE T-SHIRTS",
     "url": "https://www.amazon.eg/dp/B0G2Y6HBMW",
-    "last_price": 950.82,
-    "lowest_price": 950.82,
+    "last_price": 926.05,
+    "lowest_price": 926.05,
     "highest_price": 950.82,
     "last_alerted_price": 950.82,
     "history": [
       {
         "timestamp": 1796111411,
         "price": 950.82
+      },
+      {
+        "timestamp": 1796432445,
+        "price": 926.05
       }
     ],
-    "last_seen": 1796111411
+    "last_seen": 1796432445
   },
   "B0FJMKK9MF": {
     "title": "Levi's Womens Women's Mid-Rise Boyfriend Jeans Jeans (pack of 1)",
@@ -560192,7 +560386,7 @@
         "price": 159.38
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432477
   },
   "B0H75KKC5K": {
     "title": "Dollar IWPB 15 Dry Erase Marker Refill Ink 15 ml, Blue",
@@ -560207,7 +560401,7 @@
         "price": 49.3
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B0CQVMTYGW": {
     "title": "BABLYGlass Tumbler with Colored Handle Pack of 1, 400ml Coffee Sipper with Wooden Lid and Glass Straw Iced Tea Mug Clear Drinking Cup for Juice, Milk, Smoothie, Beer",
@@ -560331,7 +560525,7 @@
         "price": 1547.37
       }
     ],
-    "last_seen": 1796222069
+    "last_seen": 1796432438
   },
   "B0CCVTLXQS": {
     "title": "Sxhlseller 1920 x 1080 Resolution Portable Mini Projector with Rich Interface, Small and Portable and 24-60 Inch Huge Screen, LED Light Source for Home Film (EU Plug)",
@@ -560380,22 +560574,26 @@
         "price": 374.4
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B0FR7V3LLD": {
     "title": "A9 Smart Bluetooth Headset with Touch Screen & Custom App – Control Music, Calls, GPS, Messages, Remote Camera, Games, AI Voice Assistant – with USB-C Charging",
     "url": "https://www.amazon.eg/dp/B0FR7V3LLD",
-    "last_price": 399.39,
-    "lowest_price": 399.39,
+    "last_price": 397.34,
+    "lowest_price": 397.34,
     "highest_price": 399.39,
     "last_alerted_price": 399.39,
     "history": [
       {
         "timestamp": 1796137649,
         "price": 399.39
+      },
+      {
+        "timestamp": 1796432504,
+        "price": 397.34
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B0F3Y3MRKK": {
     "title": "Wireless Keyboard And Mouse Set 2.4Ghz, Cute Round Power Saving Wireless Usb Keyboard Set, Ultra Thin For Home Laptop And Desktop Computer/Mac/Smart Tv, 2*Aa Battery Used - Black",
@@ -560448,7 +560646,7 @@
         "price": 37.52
       }
     ],
-    "last_seen": 1796407515
+    "last_seen": 1796432510
   },
   "B0GXC3D7CB": {
     "title": "New Ultra 3 Smart Watch (2.01 inch Version) 7 in 1: Large Infinite Screen, Bluetooth Calls, Health Monitoring, with 7 Interchangeable Straps for Men and Women",
@@ -560468,17 +560666,21 @@
   "B09L8FNDTR": {
     "title": "Tank Power Water Filter 5 Stages Premium, 1 Year Warranty",
     "url": "https://www.amazon.eg/dp/B09L8FNDTR",
-    "last_price": 1147.84,
-    "lowest_price": 1147.84,
+    "last_price": 1126.25,
+    "lowest_price": 1126.25,
     "highest_price": 1147.84,
     "last_alerted_price": 1147.84,
     "history": [
       {
         "timestamp": 1796137656,
         "price": 1147.84
+      },
+      {
+        "timestamp": 1796432517,
+        "price": 1126.25
       }
     ],
-    "last_seen": 1796144754
+    "last_seen": 1796432517
   },
   "B098SY6HST": {
     "title": "NA Hanging Holder Kitchen Storage Basket Multifunctional Storage Rack Under Cabinet Storage Shelf Basket Wire Rack Cupboard Kitchen Storage Shelf (Color : Black)",
@@ -560613,7 +560815,7 @@
         "price": 267.4
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B0859BHSQY": {
     "title": "UGREEN Car Phone Holder Air Vent Mount Gravity Auto Clamp Retractable Cradle Clip Compatible with iPhone 13/13 Mini/13Pro/ 13 Pro Max/11/12/mini/pro max XR XS 8 7, Samsung S20 S10 A71 A70",
@@ -560778,7 +560980,7 @@
         "price": 212.03
       }
     ],
-    "last_seen": 1796407629
+    "last_seen": 1796432534
   },
   "B0D4ZGFP4C": {
     "title": "ELWATANIA SHANON FILLO 5 DOOR BEIGE * BROWN",
@@ -562098,7 +562300,7 @@
         "price": 3626.1
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B0F3V4C1YW": {
     "title": "Blender Bottle Shaker Perfect for Protein Shakes and Pre Workout 450ml or Office, Sports, School, Gym, Yoga (Orange)",
@@ -562313,17 +562515,21 @@
   "B083ZMBLTW": {
     "title": "GUESS Womens Quartz Watch, Analog Display and Stainless Steel Strap GW0033L1",
     "url": "https://www.amazon.eg/dp/B083ZMBLTW",
-    "last_price": 3390.65,
-    "lowest_price": 3390.65,
+    "last_price": 3389.8,
+    "lowest_price": 3389.8,
     "highest_price": 3390.65,
     "last_alerted_price": 3390.65,
     "history": [
       {
         "timestamp": 1796222068,
         "price": 3390.65
+      },
+      {
+        "timestamp": 1796432438,
+        "price": 3389.8
       }
     ],
-    "last_seen": 1796222068
+    "last_seen": 1796432438
   },
   "B0CZHNWPSG": {
     "title": "2 Pack 500ml Square Clear Soap Dispenser Bottle Refillable Bathroom Soap Dispenser for Lotion, Shampoo, and shower gel",
@@ -562338,7 +562544,7 @@
         "price": 57.56
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B0HFPS3R5M": {
     "title": "LC WAIKIKI Laced Men's Sneakers",
@@ -562368,22 +562574,26 @@
         "price": 5239.71
       }
     ],
-    "last_seen": 1796222084
+    "last_seen": 1796432453
   },
   "B0CYQ1LMGP": {
     "title": "Levi's Men's Classic Graphic Graphic Tees",
     "url": "https://www.amazon.eg/dp/B0CYQ1LMGP",
-    "last_price": 492.04,
-    "lowest_price": 492.04,
+    "last_price": 442.84,
+    "lowest_price": 442.84,
     "highest_price": 492.04,
     "last_alerted_price": 492.04,
     "history": [
       {
         "timestamp": 1796222091,
         "price": 492.04
+      },
+      {
+        "timestamp": 1796432453,
+        "price": 442.84
       }
     ],
-    "last_seen": 1796222091
+    "last_seen": 1796432453
   },
   "B0D68P4Q3C": {
     "title": "Reebok Mens Floatride Energy 6 Sneaker",
@@ -562488,7 +562698,7 @@
         "price": 832.5
       }
     ],
-    "last_seen": 1796222107
+    "last_seen": 1796432453
   },
   "B0D1YLMM6Q": {
     "title": "MADYOS womens SN28SL Flat Sandal",
@@ -562748,17 +562958,21 @@
   "B0DVQC6YDR": {
     "title": "grinta mens Sneakers Sneaker",
     "url": "https://www.amazon.eg/dp/B0DVQC6YDR",
-    "last_price": 303.28,
-    "lowest_price": 303.28,
+    "last_price": 295.97,
+    "lowest_price": 295.97,
     "highest_price": 303.28,
     "last_alerted_price": 303.28,
     "history": [
       {
         "timestamp": 1796222135,
         "price": 303.28
+      },
+      {
+        "timestamp": 1796432445,
+        "price": 295.97
       }
     ],
-    "last_seen": 1796222135
+    "last_seen": 1796432445
   },
   "B0C3Z25P1W": {
     "title": "SPROX mens 534492 Sneaker",
@@ -562953,10 +563167,10 @@
         "price": 153.69
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B0CXN3HVS8": {
-    "title": "Generic Girls 1 Bag",
+    "title": "Girls 1 Bag",
     "url": "https://www.amazon.eg/dp/B0CXN3HVS8",
     "last_price": 180.11,
     "lowest_price": 180.11,
@@ -562968,7 +563182,7 @@
         "price": 180.11
       }
     ],
-    "last_seen": 1796407369
+    "last_seen": 1796432465
   },
   "B01LWQADKY": {
     "title": "Faber-Castell Eraser, White",
@@ -562987,7 +563201,7 @@
         "price": 12.6
       }
     ],
-    "last_seen": 1796407390
+    "last_seen": 1796432477
   },
   "B0H9FGLMZS": {
     "title": "Bravo Slim Ballpoint Pen - (0.7 mm) - Blue - Pack of 10",
@@ -563037,17 +563251,21 @@
   "B002NM07IS": {
     "title": "Blake Explorer Copier Paper A4 80 g White",
     "url": "https://www.amazon.eg/dp/B002NM07IS",
-    "last_price": 185.77,
-    "lowest_price": 185.77,
+    "last_price": 175.45,
+    "lowest_price": 175.45,
     "highest_price": 185.77,
     "last_alerted_price": 185.77,
     "history": [
       {
         "timestamp": 1796222213,
         "price": 185.77
+      },
+      {
+        "timestamp": 1796432483,
+        "price": 175.45
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0FM3PBJ94": {
     "title": "Extra Line School Notebook Stapled English 100 Sheets Rose Design Coated Cover",
@@ -563062,7 +563280,7 @@
         "price": 27.9
       }
     ],
-    "last_seen": 1796407405
+    "last_seen": 1796432491
   },
   "B08WJKNJ8P": {
     "title": "Gelcy Lite Lead Pencils, Set Of 72 - Black Lead",
@@ -563265,7 +563483,7 @@
         "price": 1784.15
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0FQYJ66RL": {
     "title": "Redragon Darkflame Black Gamer Controller with Analog LEDs and Hall Effect G820 Triggers",
@@ -563280,7 +563498,7 @@
         "price": 1530.0
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B0H9FRT4BX": {
     "title": "Wireless Earbuds with Smart LED Touch Screen Charging Case ANC Noise Cancelling Bluetooth Headphones for iPhone Android A10",
@@ -563295,7 +563513,7 @@
         "price": 316.83
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0C4JJHM5R": {
     "title": "1.5M VGA Cable Black",
@@ -564220,7 +564438,7 @@
         "price": 8415.0
       }
     ],
-    "last_seen": 1796407620
+    "last_seen": 1796432517
   },
   "B0BRYFPRFB": {
     "title": "AARKRI SALES Stainless Steel Vacuum Flask Set with 3 Steel Cups Combo for Coffee Hot Drink and Cold Water Flask Ideal Gifting Travel Friendly Latest Flask Bottle (Multi-Color)",
@@ -564295,7 +564513,7 @@
         "price": 3837.66
       }
     ],
-    "last_seen": 1796407621
+    "last_seen": 1796432517
   },
   "B09CC39PR1": {
     "title": "Wolff - multicolor Thermal Coffee Carafe – 34oz / 1L Insulated Carafe - Food-Safe Plastic Exterior and Glass Liner, Wood-Style Handle – Keeps Drinks Hot or Cold, Leakproof Coffee and Tea Dispenser",
@@ -564310,7 +564528,7 @@
         "price": 341.88
       }
     ],
-    "last_seen": 1796407621
+    "last_seen": 1796432525
   },
   "B0CQHBTLWB": {
     "title": "Moka Pot Stainless Steel Manual Italian Espresso Maker Pot (4 Cups) Gas Stove Induction Perfect Gift for Coffee Lovers",
@@ -564389,7 +564607,7 @@
         "price": 974.25
       }
     ],
-    "last_seen": 1796407637
+    "last_seen": 1796432534
   },
   "B0FPBVQF7Q": {
     "title": "Rocky Granite Crepe Pan 40 cm, Non-Stick Surface, Wooden Stick Spread, Multi Color, Suitable for Pancakes and Omelettes",
@@ -564419,7 +564637,7 @@
         "price": 150.47
       }
     ],
-    "last_seen": 1796407638
+    "last_seen": 1796432534
   },
   "B06WD7Z8GD": {
     "title": "Delonghi Dedica Style EC 685.R Pump Espresso Machine - Red",
@@ -565299,7 +565517,7 @@
         "price": 87.0
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B09815KSPP": {
     "title": "Triple US Ports Plug Sockets",
@@ -565314,7 +565532,7 @@
         "price": 22.35
       }
     ],
-    "last_seen": 1796407522
+    "last_seen": 1796432459
   },
   "B0CX1KDK3T": {
     "title": "Umbrella Hat, Sun & Rain Protection, Rainbow Color, Hands-free Use",
@@ -565329,7 +565547,7 @@
         "price": 124.92
       }
     ],
-    "last_seen": 1796407363
+    "last_seen": 1796432459
   },
   "B0C8TDZ56B": {
     "title": "محول US واحد في ثلاثة محول 180 درجة دوران تمديد قابس السفر في اليابان كندا - (قياسي: قابس أمريكي، اللون:متعدد)",
@@ -565344,7 +565562,7 @@
         "price": 783.31
       }
     ],
-    "last_seen": 1796407559
+    "last_seen": 1796432465
   },
   "B08WJN8L5H": {
     "title": "Plastic sharpener 2 eyes cover s-661 no:e487 xl-379/a123",
@@ -565359,7 +565577,7 @@
         "price": 13.6
       }
     ],
-    "last_seen": 1796407390
+    "last_seen": 1796432477
   },
   "B0DLT67T9F": {
     "title": "Roto Original Half Dozen Liquid Ballpoint Pens - 3 Blue 2 Black 1 Red - 0.8mm",
@@ -565389,7 +565607,7 @@
         "price": 165.15
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0DHJPK1J1": {
     "title": "Roto Set Of 3 Erasable Whiteboard Pens - Blue, Black & Red - Whiteboard Pen",
@@ -565404,7 +565622,7 @@
         "price": 50.36
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432477
   },
   "B0F1NHSQKX": {
     "title": "Simba Office calculator model SI-837",
@@ -565419,22 +565637,26 @@
         "price": 87.35
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432477
   },
   "B08XRTVZ44": {
     "title": "Deli u518 neon graphite 2b pencil set - 12 pieces",
     "url": "https://www.amazon.eg/dp/B08XRTVZ44",
-    "last_price": 53.31,
-    "lowest_price": 53.31,
+    "last_price": 50.35,
+    "lowest_price": 50.35,
     "highest_price": 53.31,
     "last_alerted_price": 53.31,
     "history": [
       {
         "timestamp": 1796407391,
         "price": 53.31
+      },
+      {
+        "timestamp": 1796432477,
+        "price": 50.35
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432477
   },
   "B0983ZB82D": {
     "title": "Digital sheet protectors, u shape, a4, 50 pack - crystal",
@@ -565449,7 +565671,7 @@
         "price": 57.26
       }
     ],
-    "last_seen": 1796407391
+    "last_seen": 1796432483
   },
   "B0FZ929BBJ": {
     "title": "Extra Line Flip Chart Notebook 70×100 cm 20 Sheets 80 g professional presentation chart book for classrooms and offices White",
@@ -565464,7 +565686,7 @@
         "price": 124.95
       }
     ],
-    "last_seen": 1796407397
+    "last_seen": 1796432483
   },
   "B09VSGSS34": {
     "title": "Plastic Folding Laptop Stand, 6 Levels Height Adjustable Angle, Plastic Laptop Stand-Pink",
@@ -565479,7 +565701,7 @@
         "price": 57.6
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B099DZRY8S": {
     "title": "Merit Heavy Duty Full Metal Base with Magnetic Paper Guide Sword A3 Size Paper Cutter Trimmer",
@@ -565494,7 +565716,7 @@
         "price": 727.6
       }
     ],
-    "last_seen": 1796407398
+    "last_seen": 1796432483
   },
   "B0C1VY6R1L": {
     "title": "Simba Solid Foam 3mm Double Sided 70×100 cm White",
@@ -565509,7 +565731,7 @@
         "price": 118.15
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B09K6FTZTH": {
     "title": "El Helal and Silver star Golden Medium Palm Trash bin Grey",
@@ -565524,7 +565746,7 @@
         "price": 91.43
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B0CGFB554K": {
     "title": "Pos G-518 gel pen 0.5 (12 pieces) blue",
@@ -565539,7 +565761,7 @@
         "price": 131.78
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B091BZJP8C": {
     "title": "Gold Strong Tape for Decoration - 1cm in Length -50m",
@@ -565554,7 +565776,7 @@
         "price": 100.04
       }
     ],
-    "last_seen": 1796407404
+    "last_seen": 1796432491
   },
   "B0FJFTWZH3": {
     "title": "SONIX German Wooden Color Pencils 24 Long Colors, Single Set",
@@ -565569,7 +565791,7 @@
         "price": 101.15
       }
     ],
-    "last_seen": 1796407405
+    "last_seen": 1796432477
   },
   "B0HP45BGTG": {
     "title": "Bubble Wrap Roll, Heavy-Duty Protective Packaging for Shipping, Moving, and Storage, Roll of Bubble Wrap Size 50cm x 100m",
@@ -565704,7 +565926,7 @@
         "price": 647.1
       }
     ],
-    "last_seen": 1796407497
+    "last_seen": 1796432498
   },
   "B0GXMKH4VK": {
     "title": "UGREEN PB507 Tow-Way Fast Charging 10000mAh 20W Power Bank Gray",
@@ -565719,7 +565941,7 @@
         "price": 808.2
       }
     ],
-    "last_seen": 1796407502
+    "last_seen": 1796432504
   },
   "B0D9P5PCM7": {
     "title": "GIOPUEY Case for Anker Soundcore K20i, Silicone Shockproof Protective Cover, Ultra Thin, No Odor - Dark Blue",
@@ -565734,7 +565956,7 @@
         "price": 35.7
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B091J3T6ZK": {
     "title": "Other Wifi And USB Receiver To Contact with Internet",
@@ -565749,7 +565971,7 @@
         "price": 118.15
       }
     ],
-    "last_seen": 1796407503
+    "last_seen": 1796432504
   },
   "B0FMR6CSTD": {
     "title": "Tapo C246D Indoor/Outdoor Pan/Tilt Wifi Camera with 2K Dual Lens,125° Wide Angle -6mm Lens, Smart Tracking,Free AI Detection,Panorama,Person/Vehicle Detection,Night Vision,MicroSD Card up to 512GB",
@@ -565779,7 +566001,7 @@
         "price": 1224.0
       }
     ],
-    "last_seen": 1796407509
+    "last_seen": 1796432510
   },
   "B0BP21J3FN": {
     "title": "SoundPEATS Capsule3 Pro Wireless Earbuds with Hi-Res and LDAC, 43dB Hybrid Active Noise Cancelling Bluetooth 5.3 Earphones with 6 Mics for Calls, 52 Hours of Playtime, Transparency Mode, Game Mode",
@@ -566424,7 +566646,7 @@
         "price": 1644.75
       }
     ],
-    "last_seen": 1796407620
+    "last_seen": 1796432517
   },
   "B0F3V4WP8Z": {
     "title": "Gondol Easy-Click Food Saver (4 pcs*0,75 Lt) (155 * 230 * 125 mm) Green",
@@ -566439,7 +566661,7 @@
         "price": 149.86
       }
     ],
-    "last_seen": 1796407620
+    "last_seen": 1796432517
   },
   "B0F3V6T8GH": {
     "title": "Gondol Easy-Click Food Saver (4 pcs*0,75 Lt) (155 * 230 * 125 mm) Pink",
@@ -566454,7 +566676,7 @@
         "price": 160.65
       }
     ],
-    "last_seen": 1796407621
+    "last_seen": 1796432517
   },
   "B0CHK76MQ8": {
     "title": "SPACESHOOP Banana Sahped Lunch Box On The Go Food Container for Fruits, Snacks and Sandwiches Protected Sealing Long Term Food Storage Bento Box BPA Free Reusable Plastic Meal Box Set of 2",
@@ -566484,7 +566706,7 @@
         "price": 1007.25
       }
     ],
-    "last_seen": 1796407621
+    "last_seen": 1796432517
   },
   "B0H8DR1PT8": {
     "title": "Next store 12 Piece Glass Spice Organizer 120ml Spice Containers with Wooden Stand and 36 Labels for Easy Organization and Space Saving",
@@ -566499,7 +566721,7 @@
         "price": 230.67
       }
     ],
-    "last_seen": 1796407621
+    "last_seen": 1796432517
   },
   "B08L46ZW6N": {
     "title": "3D Cookie Cutter Press Flower Moon Cake Mold with Set 6 Pcs Pattern Baking Accessories for Pastry Mold Bakware - Muffin Fondant - Cupcake Dessert - Eid & Mid-Autumn Festival - Circle Shape",
@@ -566514,7 +566736,7 @@
         "price": 64.7
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432525
   },
   "B08DDFT8ND": {
     "title": "burger press hamburger press patty maker non-stick aluminum burger press patty maker mold with 100 wax papers for barbecue grill stuffed cheeseburger burger stuffer beef",
@@ -566544,7 +566766,7 @@
         "price": 51.68
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432525
   },
   "B091J5X6RS": {
     "title": "2 Layers Dish Rack Tableware Shelf Plate Cutlery Cup Rack Bowl Rack Kitchen Dish Shelf Cutlery accessories - Silver",
@@ -566559,7 +566781,7 @@
         "price": 274.18
       }
     ],
-    "last_seen": 1796407628
+    "last_seen": 1796432526
   },
   "B0BW6NFXRG": {
     "title": "one year warranty_Sokany SK-7028 Stainless Body Chopper",
@@ -566589,7 +566811,7 @@
         "price": 115.64
       }
     ],
-    "last_seen": 1796407629
+    "last_seen": 1796432534
   },
   "B08WJL8YTY": {
     "title": "Nouval Shawerma Pot Aluminum 44 Cm",
@@ -566604,7 +566826,7 @@
         "price": 802.1
       }
     ],
-    "last_seen": 1796407629
+    "last_seen": 1796432534
   },
   "B00D91XNCO": {
     "title": "Pasabahce Toscana Candy Bowl 13 cm - Clear",
@@ -566619,7 +566841,7 @@
         "price": 120.39
       }
     ],
-    "last_seen": 1796407637
+    "last_seen": 1796432534
   },
   "B0D9GWD551": {
     "title": "M-Design 2.1L Lunch Box Fuchsia/Teal",
@@ -566649,7 +566871,7 @@
         "price": 132.02
       }
     ],
-    "last_seen": 1796407637
+    "last_seen": 1796432534
   },
   "B0CMR434VG": {
     "title": "Strainer with Tamper for Tea, Coffee, Spices, Herbs, Compact French Press Coffee Strainer, Reusable Portable Manual Strainer",
@@ -567145,5 +567367,425 @@
       }
     ],
     "last_seen": 1796407708
+  },
+  "B0CYT8GJBM": {
+    "title": "adidas womens Ultimashow 2.0 Shoes SHOES",
+    "url": "https://www.amazon.eg/dp/B0CYT8GJBM",
+    "last_price": 2249.55,
+    "lowest_price": 2249.55,
+    "highest_price": 2249.55,
+    "last_alerted_price": 2249.55,
+    "history": [
+      {
+        "timestamp": 1796432438,
+        "price": 2249.55
+      }
+    ],
+    "last_seen": 1796432438
+  },
+  "B0C5SLPXD9": {
+    "title": "Collapsible Earring Holder With Mirror, Earring Necklace Jewelry Box Organizer Necklace Holder for for Women and Girls, Small Jewelry Organizer Box, Gifts for Girls (Green)",
+    "url": "https://www.amazon.eg/dp/B0C5SLPXD9",
+    "last_price": 126.51,
+    "lowest_price": 126.51,
+    "highest_price": 126.51,
+    "last_alerted_price": 126.51,
+    "history": [
+      {
+        "timestamp": 1796432439,
+        "price": 126.51
+      }
+    ],
+    "last_seen": 1796432439
+  },
+  "B0DHZJCNLX": {
+    "title": "CAESAR Mens Mens Jabardine Lining Jacket With Zipper Mens Jabardine Lining Jacket With Zipper",
+    "url": "https://www.amazon.eg/dp/B0DHZJCNLX",
+    "last_price": 693.0,
+    "lowest_price": 693.0,
+    "highest_price": 693.0,
+    "last_alerted_price": 693.0,
+    "history": [
+      {
+        "timestamp": 1796432445,
+        "price": 693.0
+      }
+    ],
+    "last_seen": 1796432445
+  },
+  "B07S9S4F1N": {
+    "title": "PUMA Unisex ANZARUN LITE LOW BOOT",
+    "url": "https://www.amazon.eg/dp/B07S9S4F1N",
+    "last_price": 2742.75,
+    "lowest_price": 2742.75,
+    "highest_price": 2742.75,
+    "last_alerted_price": 2742.75,
+    "history": [
+      {
+        "timestamp": 1796432445,
+        "price": 2742.75
+      }
+    ],
+    "last_seen": 1796432445
+  },
+  "B07F23DL8W": {
+    "title": "Fullmosa Smart Watch Strap 16mm 18mm 19mm 20mm 22mm 24mm, Metal Straps for Mens & Women, Compatbile for Samsung, Casio, Huawei, Fossil, Withings Smart Watch",
+    "url": "https://www.amazon.eg/dp/B07F23DL8W",
+    "last_price": 234.91,
+    "lowest_price": 234.91,
+    "highest_price": 234.91,
+    "last_alerted_price": 234.91,
+    "history": [
+      {
+        "timestamp": 1796432445,
+        "price": 234.91
+      }
+    ],
+    "last_seen": 1796432445
+  },
+  "B0FT4353PY": {
+    "title": "Adidas breaknet 2.0 shoes tennis shoes for women",
+    "url": "https://www.amazon.eg/dp/B0FT4353PY",
+    "last_price": 2974.15,
+    "lowest_price": 2974.15,
+    "highest_price": 2974.15,
+    "last_alerted_price": 2974.15,
+    "history": [
+      {
+        "timestamp": 1796432445,
+        "price": 2974.15
+      }
+    ],
+    "last_seen": 1796432445
+  },
+  "B0DTTSRTT6": {
+    "title": "Quick Release Metal Chain Watch Bands, Stainless Steel Link Watch Strap Bracelet 18mm, 19mm, 20mm, 22mm For Men Women(Silver,20MM)",
+    "url": "https://www.amazon.eg/dp/B0DTTSRTT6",
+    "last_price": 169.85,
+    "lowest_price": 169.85,
+    "highest_price": 169.85,
+    "last_alerted_price": 169.85,
+    "history": [
+      {
+        "timestamp": 1796432445,
+        "price": 169.85
+      }
+    ],
+    "last_seen": 1796432445
+  },
+  "B0HJ5Y4B2J": {
+    "title": "Junior Baby Boys Winter Outfit Set, Long Sleeve Printed Top with Pants, Soft Infant Clothing Set, Blue",
+    "url": "https://www.amazon.eg/dp/B0HJ5Y4B2J",
+    "last_price": 575.1,
+    "lowest_price": 575.1,
+    "highest_price": 575.1,
+    "last_alerted_price": 575.1,
+    "history": [
+      {
+        "timestamp": 1796432446,
+        "price": 575.1
+      }
+    ],
+    "last_seen": 1796432446
+  },
+  "B07S48SKW7": {
+    "title": "Levi's Mens VINTAGE FIT GRAPHIC TEE Western",
+    "url": "https://www.amazon.eg/dp/B07S48SKW7",
+    "last_price": 834.81,
+    "lowest_price": 834.81,
+    "highest_price": 834.81,
+    "last_alerted_price": 834.81,
+    "history": [
+      {
+        "timestamp": 1796432446,
+        "price": 834.81
+      }
+    ],
+    "last_seen": 1796432446
+  },
+  "B0GRR9684Z": {
+    "title": "Activ Mens ACTIV STRIPPED L.S SHIRT Classic (pack of 1)",
+    "url": "https://www.amazon.eg/dp/B0GRR9684Z",
+    "last_price": 721.65,
+    "lowest_price": 721.65,
+    "highest_price": 721.65,
+    "last_alerted_price": 721.65,
+    "history": [
+      {
+        "timestamp": 1796432453,
+        "price": 721.65
+      }
+    ],
+    "last_seen": 1796432453
+  },
+  "B0F2FBTT9L": {
+    "title": "adidas MEN GRAND COURT BASE 00s SHOES",
+    "url": "https://www.amazon.eg/dp/B0F2FBTT9L",
+    "last_price": 2715.06,
+    "lowest_price": 2715.06,
+    "highest_price": 2715.06,
+    "last_alerted_price": 2715.06,
+    "history": [
+      {
+        "timestamp": 1796432453,
+        "price": 2715.06
+      }
+    ],
+    "last_seen": 1796432453
+  },
+  "B0DP7CY96H": {
+    "title": "ViVin Lined Journal Notebooks, 192 Pages, Medium 5.5 x 8.3 inch, College Ruled, A5 Hardcover Notebooks for Women Men, Journaling Notebooks for Writing, Business, School & Office (Red)",
+    "url": "https://www.amazon.eg/dp/B0DP7CY96H",
+    "last_price": 89.25,
+    "lowest_price": 89.25,
+    "highest_price": 89.25,
+    "last_alerted_price": 89.25,
+    "history": [
+      {
+        "timestamp": 1796432483,
+        "price": 89.25
+      }
+    ],
+    "last_seen": 1796432483
+  },
+  "B0FCY28BC4": {
+    "title": "Thermal Paper Roll, 57mmx25mm Thermal Paper, 2 inch Thermal Paper for Mini Thermal Printer & POS Machine (Pack of 5 Rolls)",
+    "url": "https://www.amazon.eg/dp/B0FCY28BC4",
+    "last_price": 87.3,
+    "lowest_price": 87.3,
+    "highest_price": 87.3,
+    "last_alerted_price": 87.3,
+    "history": [
+      {
+        "timestamp": 1796432483,
+        "price": 87.3
+      }
+    ],
+    "last_seen": 1796432483
+  },
+  "B0D4K7FD6Q": {
+    "title": "Elmaayergy YL-112_YL191359-1 2724 Pencil HB With Eraser Top Suitable For classroom, Homeschooling, And Individual Study Environments",
+    "url": "https://www.amazon.eg/dp/B0D4K7FD6Q",
+    "last_price": 3.24,
+    "lowest_price": 3.24,
+    "highest_price": 3.24,
+    "last_alerted_price": 3.24,
+    "history": [
+      {
+        "timestamp": 1796432483,
+        "price": 3.24
+      }
+    ],
+    "last_seen": 1796432483
+  },
+  "B0BC9VNS6V": {
+    "title": "Wall Mount Phone Holder, Phone Stand with Data Cable Receiving Hole.Multi Purpose Phone Charging Dock with Adhesive.Phone Holder for Shower/Charging Compatible with iPhone and Android",
+    "url": "https://www.amazon.eg/dp/B0BC9VNS6V",
+    "last_price": 25.03,
+    "lowest_price": 25.03,
+    "highest_price": 25.03,
+    "last_alerted_price": 25.03,
+    "history": [
+      {
+        "timestamp": 1796432498,
+        "price": 25.03
+      }
+    ],
+    "last_seen": 1796432498
+  },
+  "B0B1QB9FDQ": {
+    "title": "Lazord Granite Crepe Pan - 30 Cm - Black",
+    "url": "https://www.amazon.eg/dp/B0B1QB9FDQ",
+    "last_price": 215.42,
+    "lowest_price": 215.42,
+    "highest_price": 215.42,
+    "last_alerted_price": 215.42,
+    "history": [
+      {
+        "timestamp": 1796432517,
+        "price": 215.42
+      }
+    ],
+    "last_seen": 1796432517
+  },
+  "B0DBB1XGZT": {
+    "title": "Bubbles Glass Tumbler with Lid and Spoon Cute Bear Shape 300ml Great for Milk, Juice, Chocolate, Iced Coffee, From Elegant House (1)",
+    "url": "https://www.amazon.eg/dp/B0DBB1XGZT",
+    "last_price": 30.05,
+    "lowest_price": 30.05,
+    "highest_price": 30.05,
+    "last_alerted_price": 30.05,
+    "history": [
+      {
+        "timestamp": 1796432517,
+        "price": 30.05
+      }
+    ],
+    "last_seen": 1796432517
+  },
+  "B077MXDJM8": {
+    "title": "5 O'Clock Sports Spider Shaker Bottle 500ml",
+    "url": "https://www.amazon.eg/dp/B077MXDJM8",
+    "last_price": 85.85,
+    "lowest_price": 85.85,
+    "highest_price": 85.85,
+    "last_alerted_price": 85.85,
+    "history": [
+      {
+        "timestamp": 1796432517,
+        "price": 85.85
+      }
+    ],
+    "last_seen": 1796432517
+  },
+  "B09DG7PLJ8": {
+    "title": "Lazord Granite Nonstick Square Grill Pan, 27 cm, Black, 1 Piece",
+    "url": "https://www.amazon.eg/dp/B09DG7PLJ8",
+    "last_price": 238.37,
+    "lowest_price": 238.37,
+    "highest_price": 238.37,
+    "last_alerted_price": 238.37,
+    "history": [
+      {
+        "timestamp": 1796432517,
+        "price": 238.37
+      }
+    ],
+    "last_seen": 1796432517
+  },
+  "B0G75TYSNN": {
+    "title": "Stainless Steel Double Wall Insulated Thermal Coffee Mug, Black, with SS301 Filter, Safety Lock, Easy to Carry and Clean (Black)",
+    "url": "https://www.amazon.eg/dp/B0G75TYSNN",
+    "last_price": 131.37,
+    "lowest_price": 131.37,
+    "highest_price": 131.37,
+    "last_alerted_price": 131.37,
+    "history": [
+      {
+        "timestamp": 1796432518,
+        "price": 131.37
+      }
+    ],
+    "last_seen": 1796432518
+  },
+  "B0HF4ZJ2G6": {
+    "title": "OVA Stainless Steel Thermal Mug Leak Travel Mug - Insulated Bottle, Stainless Steel 500ml (Cafe)",
+    "url": "https://www.amazon.eg/dp/B0HF4ZJ2G6",
+    "last_price": 130.05,
+    "lowest_price": 130.05,
+    "highest_price": 130.05,
+    "last_alerted_price": 130.05,
+    "history": [
+      {
+        "timestamp": 1796432525,
+        "price": 130.05
+      }
+    ],
+    "last_seen": 1796432525
+  },
+  "B0B45JVFN9": {
+    "title": "ImpiriLux Tea Bag Organizer, 1 Pack, Stackable Clear Plastic Storage Box with Hinged Lid for Countertops, Pantries, and Cabinets",
+    "url": "https://www.amazon.eg/dp/B0B45JVFN9",
+    "last_price": 115.32,
+    "lowest_price": 115.32,
+    "highest_price": 115.32,
+    "last_alerted_price": 115.32,
+    "history": [
+      {
+        "timestamp": 1796432525,
+        "price": 115.32
+      }
+    ],
+    "last_seen": 1796432525
+  },
+  "B0GNNF7GFB": {
+    "title": "ROCKY ROKI104666 Stainless Steel Corer & Peeler Set with Plastic Handle, Carded Pack, Sharp & Durable Blades, Comfortable Grip– Silver",
+    "url": "https://www.amazon.eg/dp/B0GNNF7GFB",
+    "last_price": 43.35,
+    "lowest_price": 43.35,
+    "highest_price": 43.35,
+    "last_alerted_price": 43.35,
+    "history": [
+      {
+        "timestamp": 1796432525,
+        "price": 43.35
+      }
+    ],
+    "last_seen": 1796432525
+  },
+  "B0BVBSXGQZ": {
+    "title": "Travel Mug with Leakproof Lid,Insulated Reusable Coffee Mug for Hot&Cold Drinks/Tea,Portable Stainless Steel Thermal Takeaway Travel Coffee Cup for Car/Outdoor/Picnic/Office/School (510ml Black)",
+    "url": "https://www.amazon.eg/dp/B0BVBSXGQZ",
+    "last_price": 126.65,
+    "lowest_price": 126.65,
+    "highest_price": 126.65,
+    "last_alerted_price": 126.65,
+    "history": [
+      {
+        "timestamp": 1796432525,
+        "price": 126.65
+      }
+    ],
+    "last_seen": 1796432525
+  },
+  "B0FWV3Q6KQ": {
+    "title": "50 Wraped transparent drinking straw - Transparent straw - QTY 50",
+    "url": "https://www.amazon.eg/dp/B0FWV3Q6KQ",
+    "last_price": 33.51,
+    "lowest_price": 33.51,
+    "highest_price": 33.51,
+    "last_alerted_price": 33.51,
+    "history": [
+      {
+        "timestamp": 1796432526,
+        "price": 33.51
+      }
+    ],
+    "last_seen": 1796432526
+  },
+  "B0BVJ9TMZY": {
+    "title": "50 Pcs Paper Cupcake Cups for Baking Muffin and Cupcakes Assorted Colors",
+    "url": "https://www.amazon.eg/dp/B0BVJ9TMZY",
+    "last_price": 15.47,
+    "lowest_price": 15.47,
+    "highest_price": 15.47,
+    "last_alerted_price": 15.47,
+    "history": [
+      {
+        "timestamp": 1796432526,
+        "price": 15.47
+      }
+    ],
+    "last_seen": 1796432526
+  },
+  "B004KLUQO0": {
+    "title": "Helios Top Push thermos Vacuum Jug black 1 Litre",
+    "url": "https://www.amazon.eg/dp/B004KLUQO0",
+    "last_price": 480.4,
+    "lowest_price": 480.4,
+    "highest_price": 480.4,
+    "last_alerted_price": 480.4,
+    "history": [
+      {
+        "timestamp": 1796432534,
+        "price": 480.4
+      }
+    ],
+    "last_seen": 1796432534
+  },
+  "B0B7XVVHHS": {
+    "title": "max plast Trolley multicolored 3-door plastic vegetable storage",
+    "url": "https://www.amazon.eg/dp/B0B7XVVHHS",
+    "last_price": 303.48,
+    "lowest_price": 303.48,
+    "highest_price": 303.48,
+    "last_alerted_price": 303.48,
+    "history": [
+      {
+        "timestamp": 1796432534,
+        "price": 303.48
+      }
+    ],
+    "last_seen": 1796432534
   }
 }
